@@ -1,0 +1,69 @@
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "БД: запустить",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File db/start.ps1",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "БД: статус и таблицы",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File db/status.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "БД: остановить",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File db/stop.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "БД: перезалить данные из CSV",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File db/reload.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "psql: консоль",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File db/psql.ps1",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": true }
+    },
+    {
+      "label": "Игра: статус",
+      "type": "shell",
+      "command": "python проверка/check.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Игра: карта квестов",
+      "type": "shell",
+      "command": "python проверка/check.py --map",
+      "problemMatcher": []
+    },
+    {
+      "label": "Проверить квест",
+      "type": "shell",
+      "command": "python проверка/check.py ${input:quest}",
+      "problemMatcher": []
+    },
+    {
+      "label": "Подсказка к квесту",
+      "type": "shell",
+      "command": "python проверка/check.py --hint ${input:quest}",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "quest",
+      "type": "promptString",
+      "description": "ID квеста (например q01)",
+      "default": "q01"
+    }
+  ]
+}

@@ -1,0 +1,8477 @@
+[
+  {
+    "type": 2,
+    "id": 14445547,
+    "identity": null,
+    "formulation": "Если аналоговый сигнал не содержит в своем спектре частот выше fmax, то он может быть восстановлен однозначно и без потерь по своим дискретным отсчётам, взятым с частотой, строго большей ...",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "2 * fmax",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "fmax",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "fmax2",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "2 * fmax2",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "2 / fmax",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "2 * fmax",
+          "images": [],
+          "audios": []
+        },
+        "count": 11,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445556,
+    "identity": null,
+    "formulation": "Как называется теорема, определяющая частоту дискретизации, необходимую для того, чтобы восстановить исходный сигнал однозначно и без потерь по его дискретным отсчетам?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "теорема Дирихле",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "теорема Котельникова",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "теорема Найквиста-Шеннона",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "теорема Фурье",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "теорема Дирихле",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "теорема Котельникова",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "теорема Найквиста-Шеннона",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 2
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "теорема Фурье",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445542,
+    "identity": null,
+    "formulation": "По своей физической природе видео и аудио информация — это … функции.\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "непрерывные",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "дискретные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "аналоговые",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "прерывные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "цифровые",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "непрерывные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "дискретные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "аналоговые",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "прерывные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "цифровые",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14445643,
+    "identity": null,
+    "formulation": "Укажите соответствие формата и ширины видеопотока:\n",
+    "suggestions": [
+      {
+        "left": "UHDTV",
+        "right": "более 30 Мбит/с"
+      },
+      {
+        "left": "HDTV",
+        "right": "≈ 10 Мбит/с"
+      },
+      {
+        "left": "VideoCD",
+        "right": "≈ 1 Мбит/с"
+      },
+      {
+        "left": "DVD",
+        "right": "≈ 5 Мбит/с"
+      }
+    ],
+    "options": [
+      "≈ 10 Мбит/с",
+      "≈ 1 Мбит/с",
+      "более 30 Мбит/с",
+      "≈ 5 Мбит/с"
+    ],
+    "submissions": [
+      {
+        "label": "UHDTV",
+        "submissions": [
+          {
+            "label": "более 30 Мбит/с",
+            "count": 19,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "HDTV",
+        "submissions": [
+          {
+            "label": "≈ 10 Мбит/с",
+            "count": 19,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "VideoCD",
+        "submissions": [
+          {
+            "label": "≈ 1 Мбит/с",
+            "count": 19,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "DVD",
+        "submissions": [
+          {
+            "label": "≈ 5 Мбит/с",
+            "count": 19,
+            "state": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445649,
+    "identity": null,
+    "formulation": "В каком году появился первый коммерческий формат цифрового видео Sony D1?",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "1992",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1986",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1988",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1990",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1984",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "1986",
+          "images": [],
+          "audios": []
+        },
+        "count": 11,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445712,
+    "identity": null,
+    "formulation": "Стандарты цифрового телевидения:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "PAL",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DVB-R",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DVB-C",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "ISDB",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "ATSC",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "PAL",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DVB-R",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DVB-C",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "ISDB",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "ATSC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445723,
+    "identity": null,
+    "formulation": "Как правильно в сокращенной форме записать характеристики стандарта PAL?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "720×480i×60",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "720×576i×50",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "720×576p×50",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1920×1080p×60",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "720×576i×25",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "720×576i×50",
+          "images": [],
+          "audios": []
+        },
+        "count": 18,
+        "state": 2
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "720×576i×25",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445789,
+    "identity": null,
+    "formulation": "Как будет выглядеть закодированная с помощью алгоритма RLE строка: wwwbbwwwbbbwbbbbb",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "w3b2w3b3w1b5",
+        "count": 11,
+        "state": 0
+      },
+      {
+        "label": "3w2b3w3b1w5b",
+        "count": 9,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445785,
+    "identity": null,
+    "formulation": "Алгоритм сжатия без потерь, использующийся в формате BMP:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Deflate",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование повторов (длин серий)",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование Хаффмана",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "RLE",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "Deflate",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование повторов (длин серий)",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование Хаффмана",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "RLE",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445796,
+    "identity": null,
+    "formulation": "Какие алгоритмы относятся к энтропийному кодированию?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование Шеннона-Фано",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование длин серий",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZ78",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование Хаффмана",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZ77",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование Шеннона-Фано",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование длин серий",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "LZ78",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование Хаффмана",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "LZ77",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445873,
+    "identity": null,
+    "formulation": "Алгоритм JPEG подходит для сжатия:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "астрономических изображений",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "чертежей",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "медицинских изображений",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фотореалистичных изображений",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "изображений при многоступенчатой обработке",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "астрономических изображений",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "чертежей",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "медицинских изображений",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "фотореалистичных изображений",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "изображений при многоступенчатой обработке",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445894,
+    "identity": null,
+    "formulation": "В результате применения ДКП к рабочей матрице при JPEG-кодировании коэффициенты, соответствующие высокочастотной составляющей изображения, располагаются:\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "в нижнем левом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в верхнем правом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в верхнем левом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в нижнем правом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "по середине матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "в нижнем правом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "count": 8,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445985,
+    "identity": null,
+    "formulation": "Аудиоформаты без сжатия:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "AIFF",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "WMA",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "WAV",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AIFC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MP3",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "AIFF",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "WMA",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "WAV",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AIFC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MP3",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445987,
+    "identity": null,
+    "formulation": "Особенность формата WavPack заключается в том, что кодек имеет … режим работы\n",
+    "answers": [
+      "гибридный"
+    ],
+    "submissions": [
+      {
+        "label": "гибридный",
+        "count": 4,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445991,
+    "identity": null,
+    "formulation": "В среднем минута несжатого звука занимает около 10 Мб, что соответствует аудиопотоку примерно в ...",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "170 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "320 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1400 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "192 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "56 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "1400 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "count": 9,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446069,
+    "identity": null,
+    "formulation": "Что поступает на вход энтропийного кодера видеокодека?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "несжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "несжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446065,
+    "identity": null,
+    "formulation": "Основные функциональные единицы видеокодека:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "пространственная модель",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "дискретная модель",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "энтропийный кодер",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "вейвлетный кодер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "временная модель",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "пространственная модель",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "дискретная модель",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 12
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "энтропийный кодер",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "вейвлетный кодер",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "временная модель",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446423,
+    "identity": null,
+    "formulation": "Какие стандарты цифрового сжатия видео Международного союза электросвязи (ITU) существуют?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "MPEG-2",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "H.265",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DivX",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "H.264",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MPEG-5",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "MPEG-2",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "H.265",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DivX",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "H.264",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MPEG-5",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446419,
+    "identity": null,
+    "formulation": "Выберите демультиплексоры:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "MKV",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Haali Media Splitter",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "SWF Splitter",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Microsoft AVI Splitter",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "libvlc",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "MKV",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 6
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Haali Media Splitter",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "SWF Splitter",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Microsoft AVI Splitter",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "libvlc",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446152,
+    "identity": null,
+    "formulation": "Какие субтитры могут находиться в отдельном файле:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "программные",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "вшитые",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "внешние",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "пререндеренные",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "внутренние",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "программные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 2
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "вшитые",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 12
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "внешние",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "пререндеренные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "внутренние",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 12
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446201,
+    "identity": null,
+    "formulation": "Основные виды преобразования звука:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Амплитудные преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Форматные преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Фазовые преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Волновые преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Частотные преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "Амплитудные преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Форматные преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Фазовые преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Волновые преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Частотные преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446215,
+    "identity": null,
+    "formulation": "Если на входной аудиосигнал накладывается задержанный во времени выходной сигнал (с постоянной задержкой от 50 мс), возникает эффект:\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "count": 2,
+        "state": 0
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "count": 13,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446211,
+    "identity": null,
+    "formulation": "Если задержанный аудиосигнал добавляется к оригинальному с постоянной задержкой от 5 до 50 мс, возникает эффект:\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "count": 7,
+        "state": 2
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "count": 2,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446209,
+    "identity": null,
+    "formulation": "С помощью амплитудных преобразований достигается эффект:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "компрессор",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "дисторшн",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "тремоло",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "компрессор",
+          "images": [],
+          "audios": []
+        },
+        "positive": 9,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "дисторшн",
+          "images": [],
+          "audios": []
+        },
+        "positive": 9,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "тремоло",
+          "images": [],
+          "audios": []
+        },
+        "positive": 9,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445802,
+    "identity": null,
+    "formulation": "Алгоритм сжатия без потерь, использующийся в формате PNG:\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "кодирование Шеннона-Фано",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Deflate",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "RLE",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Huffman",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "Deflate",
+          "images": [],
+          "audios": []
+        },
+        "count": 17,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445791,
+    "identity": null,
+    "formulation": "Пусть строка “aabaabaabaabccd” кодируется с помощью алгоритма Хаффмана. Какие коды будут соответствовать символам первичного алфавита?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "a — 0, b — 01, c — 011, d — 111",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "a — 111, b — 110, c — 10, d — 0",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "a — 01, b — 00, c — 10, d — 11",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "a — 1, b — 0, c — 10, d — 111",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "a — 1, b — 01, c — 001, d — 000",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "a — 1, b — 01, c — 001, d — 000",
+          "images": [],
+          "audios": []
+        },
+        "count": 9,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445535,
+    "identity": null,
+    "formulation": "Как называются осознанные сведения об окружающем мире, которые являются объектом хранения, преобразования, передачи и использования?\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Информация",
+        "count": 14,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445636,
+    "identity": null,
+    "formulation": "Физиологическим пределом заметности мерцания изображения считается частота в ….",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "16 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "60 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "48 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "100 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "24 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "48 Гц",
+          "images": [],
+          "audios": []
+        },
+        "count": 16,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445641,
+    "identity": null,
+    "formulation": "Виды управления шириной потока:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "неполный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "постоянный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "прогрессивный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "чересстрочный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "переменный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "неполный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 15
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "постоянный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "positive": 15,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "прогрессивный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 15
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "чересстрочный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 15
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "переменный битрейт",
+          "images": [],
+          "audios": []
+        },
+        "positive": 15,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445639,
+    "identity": null,
+    "formulation": "Существуют следующие виды телевизионной развёртки видеоизображения:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "межстрочная",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "прогрессивная",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "кадровая",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "чересстрочная",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "статическая",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "межстрочная",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "прогрессивная",
+          "images": [],
+          "audios": []
+        },
+        "positive": 17,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "кадровая",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "чересстрочная",
+          "images": [],
+          "audios": []
+        },
+        "positive": 17,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "статическая",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445727,
+    "identity": null,
+    "formulation": "Стандарты аналогового и цифрового телевидения:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "NTFS",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DVB-A",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "ATSC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DVB-C",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "PAL",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "NTFS",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DVB-A",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "ATSC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DVB-C",
+          "images": [],
+          "audios": []
+        },
+        "positive": 6,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "PAL",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14445715,
+    "identity": null,
+    "formulation": "Укажите соответствие стандарта и используемого числа строк:\n",
+    "suggestions": [
+      {
+        "left": "NTSC",
+        "right": "525"
+      },
+      {
+        "left": "UHDTV1",
+        "right": "2160"
+      },
+      {
+        "left": "DVB (HDTV)",
+        "right": "1080"
+      },
+      {
+        "left": "UHDTV2",
+        "right": "4320"
+      },
+      {
+        "left": "PAL",
+        "right": "625"
+      }
+    ],
+    "options": [
+      "1080",
+      "625",
+      "2160",
+      "525",
+      "4320"
+    ],
+    "submissions": [
+      {
+        "label": "NTSC",
+        "submissions": [
+          {
+            "label": "525",
+            "count": 17,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "UHDTV1",
+        "submissions": [
+          {
+            "label": "2160",
+            "count": 17,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "DVB (HDTV)",
+        "submissions": [
+          {
+            "label": "1080",
+            "count": 17,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "UHDTV2",
+        "submissions": [
+          {
+            "label": "4320",
+            "count": 17,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "PAL",
+        "submissions": [
+          {
+            "label": "625",
+            "count": 17,
+            "state": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445800,
+    "identity": null,
+    "formulation": "Алгоритм сжатия без потерь, использующийся в формате GIF:\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "RLE",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZ77",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Huffman",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Deflate",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "count": 15,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445787,
+    "identity": null,
+    "formulation": "Алгоритм сжатия без потерь Deflate представляет собой комбинацию алгоритмов:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "LZ77",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование Шеннона-Фано",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "RLE",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Кодирование Хаффмана",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "LZ77",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование Шеннона-Фано",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "RLE",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Кодирование Хаффмана",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "LZW",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445871,
+    "identity": null,
+    "formulation": "Методы сжатия растровых изображений с потерями:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Сжатие на основе предсказателей",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Вэйвлетная компрессия",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Снижение глубины цвета",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Спектральное сжатие",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Метод главных компонент",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "Сжатие на основе предсказателей",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Вэйвлетная компрессия",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Снижение глубины цвета",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Спектральное сжатие",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Метод главных компонент",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445878,
+    "identity": null,
+    "formulation": "В результате применения ДКП к рабочей матрице при JPEG-кодировании коэффициенты, соответствующие низкочастотной составляющей изображения, располагаются:",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "по середине матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в верхнем правом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в верхнем левом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в нижнем левом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "в нижнем правом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "в верхнем левом углу матрицы",
+          "images": [],
+          "audios": []
+        },
+        "count": 7,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445888,
+    "identity": null,
+    "formulation": "На каких шагах JPEG-кодировании осуществляется сжатие без потерь?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "При квантовании коэффициентов ДКП.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При свертке вектора с помощью алгоритма группового кодирования.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При свертке получившихся пар кодированием по Хаффману.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При цветовой субдискретизации изображения.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При “зигзаг”-сканировании.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "При квантовании коэффициентов ДКП.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При свертке вектора с помощью алгоритма группового кодирования.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При свертке получившихся пар кодированием по Хаффману.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При цветовой субдискретизации изображения.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При “зигзаг”-сканировании.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445884,
+    "identity": null,
+    "formulation": "На каких шагах JPEG-кодирования можно регулировать степень сжатия изображения:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "При цветовой субдискретизации изображения.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При квантовании коэффициентов ДКП.",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При “зигзаг”-сканировании.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При дискретном косинусном преобразовании.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При переводе изображение из цветового пространства RGB в YCbCr.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "При цветовой субдискретизации изображения.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При квантовании коэффициентов ДКП.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При “зигзаг”-сканировании.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При дискретном косинусном преобразовании.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "При переводе изображение из цветового пространства RGB в YCbCr.",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445983,
+    "identity": null,
+    "formulation": "Сокращение статистической избыточности основано на учете свойств самих звуковых сигналов. Она определяется наличием … связи между соседними отсчетами цифрового звукового сигнала.\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "корреляционной",
+        "count": 8,
+        "state": -1
+      },
+      {
+        "label": "Корреляционной",
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445973,
+    "identity": null,
+    "formulation": "... — это некая стандартная оболочка, в которой хранятся данные, сжатые тем или иным кодеком. Его спецификации определяют только способ сохранения данных (а не алгоритм кодирования) в пределах одного файла.",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Медиаконтейнер",
+        "count": 8,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445981,
+    "identity": null,
+    "formulation": "Сжатие аудиоданных с потерями основывается на:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "использовании эффекта сокрытия",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "использовании эффекта маскировки",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "неспособность человека в определенных случаях различать громкие звуки в  присутствии тихих",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "несовершенстве человеческого слуха при восприятии звуковой информации",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "неспособность человека в определенных случаях различать тихие звуки в присутствии более громких",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "использовании эффекта сокрытия",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "использовании эффекта маскировки",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "неспособность человека в определенных случаях различать громкие звуки в  присутствии тихих",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "несовершенстве человеческого слуха при восприятии звуковой информации",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "неспособность человека в определенных случаях различать тихие звуки в присутствии более громких",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446071,
+    "identity": null,
+    "formulation": "Что получается на выходе временной модели видеокодека?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "сжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 15
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "сжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446063,
+    "identity": null,
+    "formulation": "Что получается на выходе пространственной модели видеокодека?",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "сжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "count": 17,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446058,
+    "identity": null,
+    "formulation": "Какие виды избыточности в видеоинформации стремится устранить видеокодек?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "статистическую избыточность",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "психоакустическую избыточность",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "временную избыточность",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "корреляционную избыточность",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "пространственную избыточность",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "статистическую избыточность",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "психоакустическую избыточность",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "временную избыточность",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "корреляционную избыточность",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "пространственную избыточность",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446067,
+    "identity": null,
+    "formulation": "Что поступает на вход пространственной модели видеокодека?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "коэффициенты преобразования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "несжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "count": 20,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "несжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446532,
+    "identity": null,
+    "formulation": "Как называется замена сигнала f(t) с непрерывным временем t на последовательность чисел f(ti) для дискретного набора моментов времени t1, t2,..., ti?\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Дискретизация",
+        "count": 4,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446535,
+    "identity": null,
+    "formulation": "Перевод в систему Y′CbCr позволяет передать информацию о яркости с полным разрешением, а для цветоразностных компонент произвести выборку с уменьшением числа передаваемых элементов изображения, так как человеческий глаз менее чувствителен к перепадам цвета. Это называется цветовой ...\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "субдискретизацией",
+        "count": 3,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14446512,
+    "identity": null,
+    "formulation": "Соответствие между методом сжатия аудиоданных и видом избыточности данных, которая при этом устраняется:\n",
+    "suggestions": [
+      {
+        "left": "Сжатие без потерь",
+        "right": null
+      },
+      {
+        "left": "Сжатие с потерями",
+        "right": null
+      }
+    ],
+    "options": [
+      "Временная избыточность",
+      "Статистическая избыточность",
+      "Психоакустическая избыточность"
+    ],
+    "submissions": [
+      {
+        "label": "Сжатие без потерь",
+        "submissions": [
+          {
+            "label": "Статистическая избыточность",
+            "count": 12,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "Сжатие с потерями",
+        "submissions": [
+          {
+            "label": "Психоакустическая избыточность",
+            "count": 12,
+            "state": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446425,
+    "identity": null,
+    "formulation": "Какие кодеки следуют стандарту H.264?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "QuickTime 6",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Nero Digital AVC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DivX 7",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Xvid",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x264",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "QuickTime 6",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 14
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Nero Digital AVC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DivX 7",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Xvid",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "x264",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 4
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446429,
+    "identity": null,
+    "formulation": "Какие кодеки могут использоваться в WebM-файлах?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "x265",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "VP9",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AV1",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x264",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "VP8",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "x265",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "VP9",
+          "images": [],
+          "audios": []
+        },
+        "positive": 17,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AV1",
+          "images": [],
+          "audios": []
+        },
+        "positive": 17,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "x264",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "VP8",
+          "images": [],
+          "audios": []
+        },
+        "positive": 17,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446415,
+    "identity": null,
+    "formulation": "Укажите, что может входить в состав видеофайла:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "видеоряд",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "аудиоряд",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "текстовые описатели (тэги)",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "кодек",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "служебная информация",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "видеоряд",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "аудиоряд",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "текстовые описатели (тэги)",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "кодек",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "служебная информация",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446154,
+    "identity": null,
+    "formulation": "Какие форматы субтитров существуют?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "ASS",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "SGML",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "SAMI",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "TTML",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "STR",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "ASS",
+          "images": [],
+          "audios": []
+        },
+        "positive": 19,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "SGML",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 19
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "SAMI",
+          "images": [],
+          "audios": []
+        },
+        "positive": 19,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "TTML",
+          "images": [],
+          "audios": []
+        },
+        "positive": 19,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "STR",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 19
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446156,
+    "identity": null,
+    "formulation": "Какие форматы субтитров существуют?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "SRT",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "SSA",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "SBV",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "XML",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MKS",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "SRT",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "SSA",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "SBV",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "XML",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MKS",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446197,
+    "identity": null,
+    "formulation": "Значение уровня звука и субъективно слышимой громкости совпадают только на частоте … Гц. [Введите число]",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "1000",
+        "count": 9,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445549,
+    "identity": null,
+    "formulation": "… — способ дискретизации изображений, при котором происходит представление сигналов в виде выборки их значений (отсчетов) в отдельных, регулярно расположенных точках.\n",
+    "answers": [
+      "Растрирование"
+    ],
+    "submissions": [
+      {
+        "label": "Растрирование",
+        "count": 7,
+        "state": 2
+      },
+      {
+        "label": "Пространственная дискретизация",
+        "count": 5,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445551,
+    "identity": null,
+    "formulation": "Предположим, что мы попытались оцифровать музыку, спектр которой ограничен частотой 20 кГц, но при записи какой-то электроприбор сгенерировал сильную помеху с ультразвуковой частотой 41 кГц, которая проникла в аналоговый звуковой сигнал. Мы производим оцифровку с частотой 44.1 кГц. На какую частоту в результате алиасинга «отразится» помеха?",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "3.1 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "5.1 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "4.9 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "3.1 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "4 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "3.1 Гц",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "3.1 кГц",
+          "images": [],
+          "audios": []
+        },
+        "count": 9,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445651,
+    "identity": null,
+    "formulation": "Сколько места на диске будет занимать несжатое видео (1280x720, 25fps, 24 бита на пиксель) продолжительность 10 минут? ",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "40,5 Гб",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "44,5 Гб",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "40,5 Мб",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "100 Мб",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "4 Мб",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "40,5 Гб",
+          "images": [],
+          "audios": []
+        },
+        "count": 13,
+        "state": 2
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "44,5 Гб",
+          "images": [],
+          "audios": []
+        },
+        "count": 2,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14445721,
+    "identity": null,
+    "formulation": "Соответствие между форматом сэмплирования и разрешением цветоразностных компонент по отношению к яркостной компоненте:",
+    "suggestions": [
+      {
+        "left": "½ горизонтального разрешения, полное вертикальное разрешение",
+        "right": null
+      },
+      {
+        "left": "полное горизонтальное разрешение, полное вертикальное разрешение",
+        "right": null
+      },
+      {
+        "left": "½ горизонтального разрешения, ½ вертикального разрешение",
+        "right": null
+      }
+    ],
+    "options": [
+      "4:4:4",
+      "4:2:0",
+      "4:2:2"
+    ],
+    "submissions": [
+      {
+        "label": "½ горизонтального разрешения, полное вертикальное разрешение",
+        "submissions": [
+          {
+            "label": "4:2:2",
+            "count": 10,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "полное горизонтальное разрешение, полное вертикальное разрешение",
+        "submissions": [
+          {
+            "label": "4:4:4",
+            "count": 10,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "½ горизонтального разрешения, ½ вертикального разрешение",
+        "submissions": [
+          {
+            "label": "4:2:0",
+            "count": 10,
+            "state": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445710,
+    "identity": null,
+    "formulation": "Стандарты аналогового телевидения:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "NTSC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "PAL",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "NTFS",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DVB-A",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "ATSC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "SECAM",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "NTSC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 17,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "PAL",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "NTFS",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DVB-A",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "ATSC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 17
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "SECAM",
+          "images": [],
+          "audios": []
+        },
+        "positive": 14,
+        "negative": 3
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445719,
+    "identity": null,
+    "formulation": "Как обозначается яркостная компонента в модели YCbCr?\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Y",
+        "count": 9,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445794,
+    "identity": null,
+    "formulation": "Растровые форматы, использующие сжатие без потерь (в стандартном режиме работы):\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "JPEG 2000",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "GIF",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "PNG",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "JPEG",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "BMP",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "JPEG 2000",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "GIF",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 3
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "PNG",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "JPEG",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "BMP",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445899,
+    "identity": null,
+    "formulation": "Как называется искажение изображения, проявляющееся в виде ореолов по границам резких переходов цветов?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "строб",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "постеризация",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "эффект Гиббса",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "алиасинг",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "муар",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "эффект Гиббса",
+          "images": [],
+          "audios": []
+        },
+        "count": 9,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445995,
+    "identity": null,
+    "formulation": "Форматы сжатия аудиоданных с потерями:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "AAC",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Ogg Theora",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "WMA",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MP3",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AIFF",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "AAC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Ogg Theora",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "WMA",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MP3",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AIFF",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446061,
+    "identity": null,
+    "formulation": "Что поступает на вход временной модели видеокодека?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "несжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "сжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "несжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "сжатый видеосигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "сохранённые кадры",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "векторы компенсации движения",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 12
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "остаточные кадры",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 11
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446537,
+    "identity": null,
+    "formulation": "Кадровая частота и частота кадровой развёртки всегда равны.",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Верно",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Неверно",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "Неверно",
+          "images": [],
+          "audios": []
+        },
+        "count": 8,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446522,
+    "identity": null,
+    "formulation": "Форматы сжатия аудиоданных с потерями:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Ogg Vorbis",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "ALAC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "WMA Pro",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AAC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "M4A",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "Ogg Vorbis",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "ALAC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "WMA Pro",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AAC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "M4A",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446427,
+    "identity": null,
+    "formulation": "Укажите кодеки:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "AV1",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x265",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MP4",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "VP8",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AVI",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "AV1",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "x265",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MP4",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "VP8",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AVI",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446421,
+    "identity": null,
+    "formulation": "Укажите видеоконтейнеры:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "M4V",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DivX",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "FLV",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "H.264",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MKV",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "M4V",
+          "images": [],
+          "audios": []
+        },
+        "positive": 12,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DivX",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 12
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "FLV",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 2
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "H.264",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 13
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MKV",
+          "images": [],
+          "audios": []
+        },
+        "positive": 13,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446417,
+    "identity": null,
+    "formulation": "ПО, которое разделяет видеофайл на индивидуальные элементарные потоки, т.е. видеоряд, аудио и субтитры, и отправляет их на декодирование различным декодерам называется:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "демультиплексор",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "сплиттер",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "конвертер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "кодек",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "мультиплексор",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "демультиплексор",
+          "images": [],
+          "audios": []
+        },
+        "positive": 9,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "сплиттер",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "конвертер",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "кодек",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "мультиплексор",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 9
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446147,
+    "identity": null,
+    "formulation": "Субтитры бывают:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "внешние",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "пререндеренные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "вшитые",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "программные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "внутренние",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "внешние",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "пререндеренные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "вшитые",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "программные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "внутренние",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446207,
+    "identity": null,
+    "formulation": "Если задержанный аудиосигнал добавляется к оригинальному с переменной задержкой до 10 мс, возникает эффект:",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "задержка",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "count": 14,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445537,
+    "identity": null,
+    "formulation": "Создателем общей теории информации и основоположником цифровой связи считается … [указать имя и фамилию]\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Клод Шеннон",
+        "count": 7,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445560,
+    "identity": null,
+    "formulation": "Как называются фильтры, которые позволяют ограничить спектр сигнала перед оцифровкой для избегания алиасинга?",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "фильтры высоких частот",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фильтры средних частот",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фильтры низких частот",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "фильтры средних частот",
+          "images": [],
+          "audios": []
+        },
+        "count": 4,
+        "state": 0
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "фильтры низких частот",
+          "images": [],
+          "audios": []
+        },
+        "count": 2,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445647,
+    "identity": null,
+    "formulation": "Как называется технология кодирования изображений со снижением цветового разрешения, при которой частота выборки цветоразностных сигналов может быть меньше частоты выборки яркостного сигнала?\n",
+    "answers": [
+      "Цветовая субдискретизация"
+    ],
+    "submissions": [
+      {
+        "label": "хроматическая субдискретизация",
+        "count": 5,
+        "state": -1
+      },
+      {
+        "label": "Цветовая субдискретизация",
+        "count": 9,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445977,
+    "identity": null,
+    "formulation": "Сжатие основано на устранении …, содержащейся в исходных данных.\n",
+    "answers": [
+      "избыточности"
+    ],
+    "submissions": [
+      {
+        "label": "избыточности",
+        "count": 7,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445975,
+    "identity": null,
+    "formulation": "Сжатие каких данных принципиально не возможно без потерь?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "видеоданные, сжатые с использованием ДКП",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "белый шум",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "зашифрованные сообщения",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "случайный сигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "цифровой сигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "видеоданные, сжатые с использованием ДКП",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 6
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "белый шум",
+          "images": [],
+          "audios": []
+        },
+        "positive": 6,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "зашифрованные сообщения",
+          "images": [],
+          "audios": []
+        },
+        "positive": 6,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "случайный сигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "цифровой сигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 6
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446075,
+    "identity": null,
+    "formulation": "При сжатии методом MJEPG межкадровая разница учитывается.",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Верно",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Неверно",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "Верно",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "Неверно",
+          "images": [],
+          "audios": []
+        },
+        "count": 12,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446524,
+    "identity": null,
+    "formulation": "Предположим, что мы попытались оцифровать музыку, спектр которой ограничен частотой 20 кГц, но при записи какой-то электроприбор сгенерировал сильную помеху с ультразвуковой частотой 39.5 кГц, которая проникла в аналоговый звуковой сигнал. Мы производим оцифровку с частотой 44.1 кГц. На какую частоту в результате алиасинга «отразится» помеха?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "4.5 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "5.1 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "4.1 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "4.6 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "5 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "4.5 кГц",
+          "images": [],
+          "audios": []
+        },
+        "count": 5,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "4.6 кГц",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446514,
+    "identity": null,
+    "formulation": "Файлы каких расширений создаются в гибридном режиме работы кодека WavPack?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "wpc",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "wvc",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "wp",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "wv",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "wc",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "wpc",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 4
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "wvc",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "wp",
+          "images": [],
+          "audios": []
+        },
+        "positive": 4,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "wv",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "wc",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 4
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446530,
+    "identity": null,
+    "formulation": "Какие сигналы принимают ряд конечных значений из диапазона величин?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "дискретные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "цифровые",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "аналоговые",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "квантованные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "дискретные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "цифровые",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 3
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "аналоговые",
+          "images": [],
+          "audios": []
+        },
+        "positive": 1,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "квантованные",
+          "images": [],
+          "audios": []
+        },
+        "positive": 6,
+        "negative": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446205,
+    "identity": null,
+    "formulation": "Эффект преобразования звука, позволяющий добиться псевдо стерео звучания:\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "задержка",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "count": 7,
+        "state": 0
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445558,
+    "identity": null,
+    "formulation": "Считается, что человек слышит частоты в диапазоне ...\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "от 20 до 10 000 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "от 15 до 30 000 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "от 20 до 20 000 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "от 10 Гц до 25 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "от 20 Гц до 20 кГц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "от 20 до 10 000 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "от 15 до 30 000 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "от 20 до 20 000 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 9,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "от 10 Гц до 25 кГц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "от 20 Гц до 20 кГц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 6
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445540,
+    "identity": null,
+    "formulation": "Аналоговая информация базируется на ряде фиксированных уровней представления некоторых параметров, а дискретная информация характеризуется плавным изменением параметров.",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Верно",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Неверно",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "Неверно",
+          "images": [],
+          "audios": []
+        },
+        "count": 8,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445553,
+    "identity": null,
+    "formulation": "Как проявляется алиасинг на изображениях?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "хроматические аберрации",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "блочные границы",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "муаровый узор",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "шарпинг",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "постеризация",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "хроматические аберрации",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "блочные границы",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "муаровый узор",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "шарпинг",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 9
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "постеризация",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 4
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445645,
+    "identity": null,
+    "formulation": "При какой частоте развертки человек не увидит мерцания изображения?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "25 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "30 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "120 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "50 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "60 Гц",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "25 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "30 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 16
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "120 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "50 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "60 Гц",
+          "images": [],
+          "audios": []
+        },
+        "positive": 16,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445725,
+    "identity": null,
+    "formulation": "Как правильно в сокращенной форме записать характеристики стандарта NTSC?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "720×480i×60",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "720×576i×50",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "720×480i×50",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "720×480p×30",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "1920×1080p×60",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "720×480i×60",
+          "images": [],
+          "audios": []
+        },
+        "count": 11,
+        "state": 2
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "720×576i×50",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14445717,
+    "identity": null,
+    "formulation": "Укажите соответствие стандарта и используемой частоты:\n",
+    "suggestions": [
+      {
+        "left": "Частота кадровой развёртки в стандарте NTSC",
+        "right": "59,94"
+      },
+      {
+        "left": "Частота кадровой развёртки в стандарте PAL",
+        "right": "50"
+      },
+      {
+        "left": "Кадровая частота в стандарте PAL",
+        "right": "25"
+      },
+      {
+        "left": "Кадровая частота в стандарте NTSC",
+        "right": "29,97"
+      }
+    ],
+    "options": [
+      "50",
+      "59,94",
+      "25",
+      "29,97"
+    ],
+    "submissions": [
+      {
+        "label": "Частота кадровой развёртки в стандарте NTSC",
+        "submissions": [
+          {
+            "label": "59,94",
+            "count": 12,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "Частота кадровой развёртки в стандарте PAL",
+        "submissions": [
+          {
+            "label": "50",
+            "count": 12,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "Кадровая частота в стандарте PAL",
+        "submissions": [
+          {
+            "label": "25",
+            "count": 12,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "Кадровая частота в стандарте NTSC",
+        "submissions": [
+          {
+            "label": "29,97",
+            "count": 12,
+            "state": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445892,
+    "identity": null,
+    "formulation": "Алгоритм сжатия, лежащий в основе JPEG-LS, использует:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "классификацию контекста",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "LZW-кодирование смоделированной ошибки предсказания",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "адаптивное предсказание значения текущего пиксела по окружению",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "энтропийное кодирование скорректированной ошибки предсказания",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "контекстное моделирование ошибки без коррекции",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "классификацию контекста",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "LZW-кодирование смоделированной ошибки предсказания",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "адаптивное предсказание значения текущего пиксела по окружению",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "энтропийное кодирование скорректированной ошибки предсказания",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "контекстное моделирование ошибки без коррекции",
+          "images": [],
+          "audios": []
+        },
+        "positive": 2,
+        "negative": 5
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14446077,
+    "identity": null,
+    "formulation": "Установите соответствие между типом кадра и его описанием:\n",
+    "suggestions": [
+      {
+        "left": "Могут содержать макроблоки: независимые, со ссылкой на предыдущий кадр или со ссылкой на 2 кадра  — предыдущий и последующий; либо на несколько предыдущих и последующих кадров",
+        "right": "B-кадры"
+      },
+      {
+        "left": "Могут содержать только макроблоки, сжатые независимо от других кадров",
+        "right": "I-кадры"
+      },
+      {
+        "left": "Могут содержать как независимо сжатые макроблоки, так и макроблоки со ссылкой на другой, предыдущий, I- или P-кадр",
+        "right": "P-кадры"
+      }
+    ],
+    "options": [
+      "P-кадры",
+      "B-кадры",
+      "I-кадры"
+    ],
+    "submissions": [
+      {
+        "label": "Могут содержать макроблоки: независимые, со ссылкой на предыдущий кадр или со ссылкой на 2 кадра  — предыдущий и последующий; либо на несколько предыдущих и последующих кадров",
+        "submissions": [
+          {
+            "label": "B-кадры",
+            "count": 11,
+            "state": 2
+          },
+          {
+            "label": "P-кадры",
+            "count": 2,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "Могут содержать только макроблоки, сжатые независимо от других кадров",
+        "submissions": [
+          {
+            "label": "I-кадры",
+            "count": 13,
+            "state": 2
+          }
+        ]
+      },
+      {
+        "label": "Могут содержать как независимо сжатые макроблоки, так и макроблоки со ссылкой на другой, предыдущий, I- или P-кадр",
+        "submissions": [
+          {
+            "label": "P-кадры",
+            "count": 13,
+            "state": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446410,
+    "identity": null,
+    "formulation": "Какие группы стандартов цифрового кодирования видео- и аудиосигналов Международной организации по стандартизации (ISO) существуют?",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "JPEG",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "DVB",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "H.263",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MPEG-4",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MPEG-2",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "JPEG",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 3
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "DVB",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "H.263",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 10
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MPEG-4",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MPEG-2",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 0,
+    "id": 14446413,
+    "identity": null,
+    "formulation": "Укажите соответствие между номером части стандарта MPEG-4 и её названием:",
+    "suggestions": [
+      {
+        "left": "Advanced Video Coding",
+        "right": null
+      },
+      {
+        "left": "Systems",
+        "right": null
+      },
+      {
+        "left": "Audio",
+        "right": null
+      },
+      {
+        "left": "Visual",
+        "right": null
+      },
+      {
+        "left": "MP4 формат файла",
+        "right": null
+      }
+    ],
+    "options": [
+      "Part 14",
+      "Part 1",
+      "Part 3",
+      "Part 10",
+      "Part 2"
+    ],
+    "submissions": [
+      {
+        "label": "Advanced Video Coding",
+        "submissions": [
+          {
+            "label": "Part 10",
+            "count": 11,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "Systems",
+        "submissions": [
+          {
+            "label": "Part 1",
+            "count": 11,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "Audio",
+        "submissions": [
+          {
+            "label": "Part 3",
+            "count": 11,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "Visual",
+        "submissions": [
+          {
+            "label": "Part 2",
+            "count": 11,
+            "state": -1
+          }
+        ]
+      },
+      {
+        "label": "MP4 формат файла",
+        "submissions": [
+          {
+            "label": "Part 14",
+            "count": 11,
+            "state": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446149,
+    "identity": null,
+    "formulation": "Какие субтитры будут наилучшего качества:",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "вшитые",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "внутренние",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "программные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "пререндеренные",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "внешние",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "внешние",
+          "images": [],
+          "audios": []
+        },
+        "count": 8,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "вшитые",
+          "images": [],
+          "audios": []
+        },
+        "count": 1,
+        "state": -1
+      },
+      {
+        "type": "single",
+        "label": {
+          "text": "пререндеренные",
+          "images": [],
+          "audios": []
+        },
+        "count": 3,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445989,
+    "identity": null,
+    "formulation": "…-файл – содержит в себе информацию о разбиении большого FLAC или ALE-файла на треки и о названиях этих треков. [Введите расширение файла]",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "CUE",
+        "count": 7,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446516,
+    "identity": null,
+    "formulation": "Большинство MP3 файлов в настоящий момент содержат ...-метаданные, которые предшествуют или следуют за MP3-фрагментом и содержат данные о названии трека, альбома, имени исполнителя и т. д. (введите название формата метаданных)",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "ID3",
+        "count": 2,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446518,
+    "identity": null,
+    "formulation": "Форматы сжатия аудиоданных без потерь:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "ALE",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MP3",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "MKA",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AAC Lossless",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "APE",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "ALE",
+          "images": [],
+          "audios": []
+        },
+        "positive": 4,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MP3",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "MKA",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AAC Lossless",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "APE",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446199,
+    "identity": null,
+    "formulation": "… звука — субъективное восприятие силы звука, главным образом зависящее от звукового давления, амплитуды и частоты звуковых колебаний.\n",
+    "answers": [
+      "Громкость"
+    ],
+    "submissions": [
+      {
+        "label": "Громкость",
+        "count": 8,
+        "state": 2
+      },
+      {
+        "label": "громкость",
+        "count": 2,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445545,
+    "identity": null,
+    "formulation": "Аналогово-цифровое преобразование состоит из:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "дискретизации",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "свёртки",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "оптимизации",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "кадрирования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "квантования",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "дискретизации",
+          "images": [],
+          "audios": []
+        },
+        "positive": 10,
+        "negative": 1
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "свёртки",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "оптимизации",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "кадрирования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 11
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "квантования",
+          "images": [],
+          "audios": []
+        },
+        "positive": 11,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445993,
+    "identity": null,
+    "formulation": "При какой скорости потока сжатых аудиоданных сохранится естественное звучание музыки?\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "80 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "56 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "192 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "256 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "320 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "80 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "56 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "192 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "256 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "320 кбит/c",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446508,
+    "identity": null,
+    "formulation": "Если попытаться оцифровать сигнал с недостаточной для него частотой дискретизации, возникнет нежелательный эффект, который называется .... \n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "алиасинг",
+        "count": 4,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446203,
+    "identity": null,
+    "formulation": "Амплитудные преобразования можно осуществить, умножая амплитуду сигнала:",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "на модулирующую функцию",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "на другой сигнал",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "на некоторое фиксированное число",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "на фазомодулирующую функцию",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "на модулирующую функцию",
+          "images": [],
+          "audios": []
+        },
+        "positive": 4,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "на другой сигнал",
+          "images": [],
+          "audios": []
+        },
+        "positive": 4,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "на некоторое фиксированное число",
+          "images": [],
+          "audios": []
+        },
+        "positive": 4,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "на фазомодулирующую функцию",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 4
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445979,
+    "identity": null,
+    "formulation": "Сжатие аудиоданных представляет собой процесс уменьшения скорости цифрового потока за счет сокращения … избыточности цифрового звукового сигнала.",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "статистической",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "функциональной",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "пространственной",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "психоакустической",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "временной",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "статистической",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "функциональной",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "пространственной",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "психоакустической",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "временной",
+          "images": [],
+          "audios": []
+        },
+        "positive": 3,
+        "negative": 4
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446510,
+    "identity": null,
+    "formulation": "Имеется возможность проследить траекторию каждого пиксела между последовательными кадрами. Порождаемое при этом поле траекторий пикселов называется ...\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Оптический поток",
+        "count": 3,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445897,
+    "identity": null,
+    "formulation": "Какие недостатки существуют у JPEG-сжатия:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "При повышении степени сжатия изображение распадается на отдельные квадраты",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Проявляется эффект Гиббса",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Проявляется размытие (блюр) изображения",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Нельзя задать степень сжатия",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "Проявляется муар",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "При повышении степени сжатия изображение распадается на отдельные квадраты",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Проявляется эффект Гиббса",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Проявляется размытие (блюр) изображения",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Нельзя задать степень сжатия",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 7
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "Проявляется муар",
+          "images": [],
+          "audios": []
+        },
+        "positive": 7,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446528,
+    "identity": null,
+    "formulation": "Что является материальным носителем информации?",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Носитель",
+        "count": 5,
+        "state": -1
+      },
+      {
+        "label": "Жесткие диски",
+        "count": 2,
+        "state": -1
+      },
+      {
+        "label": "Постоянное запоминающее устройство",
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14446506,
+    "identity": null,
+    "formulation": "Как называется разбиение сигнала по уровню, когда выбирается некий набор возможных значение сигнала f1, f2, ..., fi, ... и каждому f(ti) сопоставляется ближайшее число из этого набора?\n",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "Квантование",
+        "count": 5,
+        "state": -1
+      },
+      {
+        "label": "квантование",
+        "count": 1,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446213,
+    "identity": null,
+    "formulation": "Если сигнал раздваивается, часть его фильтруется фазовым фильтром для создания фазового сдвига, после чего фильтрованный и нефильтрованный сигналы смешиваются, возникает эффект: \n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "эхо",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "реверберация",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "хор",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "флэнжер",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "фэйзер",
+          "images": [],
+          "audios": []
+        },
+        "count": 9,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445886,
+    "identity": null,
+    "formulation": "На каком шаге JPEG кодирования может осуществляться цветовая субдискретизация?\n",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "При дискретном косинусном преобразовании.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При переводе изображение из цветового пространства RGB в цветовое пространство YCbCr.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При разбиении исходного изображения на рабочие матрицы.",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При квантовании коэффициентов ДКП.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "При “зигзаг”-сканировании.",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "При разбиении исходного изображения на рабочие матрицы.",
+          "images": [],
+          "audios": []
+        },
+        "count": 4,
+        "state": 2
+      }
+    ]
+  },
+  {
+    "type": 4,
+    "id": 14445882,
+    "identity": null,
+    "formulation": "Предположим, мы сжали некую последовательность с помощью алгоритма группового кодирования, используемого в одном из этапов JPEG кодирования. Получились следующие пары (0,4) (0,3) (2,-5) (1,1). Введите исходную последовательность [укажите числа, разделитель — пробел].",
+    "answers": [],
+    "submissions": [
+      {
+        "label": "4   3   0   0   − 5   0   1",
+        "count": 4,
+        "state": -1
+      },
+      {
+        "label": "4 7 4 6",
+        "count": 2,
+        "state": -1
+      },
+      {
+        "label": "4 3 0 0 -5 0 1",
+        "count": 2,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446526,
+    "identity": null,
+    "formulation": "Пусть строка “xyxwxzyyxzxxywxx” кодируется с помощью алгоритма Хаффмана. Какие коды будут соответствовать символам первичного алфавита?",
+    "single": true,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "x — 0, y — 01, z — 011, w — 111",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x — 111, y — 110, z — 10, w — 0",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x — 1, y — 00, z — 10, w — 11",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x — 0, y — 100, z — 110, w — 111",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "x — 1, y — 01, z — 001, w — 000",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "single",
+        "label": {
+          "text": "x — 0, y — 100, z — 110, w — 111",
+          "images": [],
+          "audios": []
+        },
+        "count": 3,
+        "state": -1
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14445890,
+    "identity": null,
+    "formulation": "Алгоритм JPEG НЕ подходит для сжатия:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "медицинских изображений",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "изображений при многоступенчатой обработке",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "фотореалистичных изображений",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "астрономических изображений",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "чертежей",
+          "images": [],
+          "audios": []
+        },
+        "mark": true
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "медицинских изображений",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "изображений при многоступенчатой обработке",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "фотореалистичных изображений",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 8
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "астрономических изображений",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "чертежей",
+          "images": [],
+          "audios": []
+        },
+        "positive": 8,
+        "negative": 0
+      }
+    ]
+  },
+  {
+    "type": 2,
+    "id": 14446520,
+    "identity": null,
+    "formulation": "Форматы сжатия аудиоданных без потерь:\n",
+    "single": false,
+    "options": [
+      {
+        "type": "option",
+        "label": {
+          "text": "Vorbis",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "WavPack",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "ALAC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "AAC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      },
+      {
+        "type": "option",
+        "label": {
+          "text": "FLAC",
+          "images": [],
+          "audios": []
+        },
+        "mark": false
+      }
+    ],
+    "submissions": [
+      {
+        "type": "multi",
+        "label": {
+          "text": "Vorbis",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "WavPack",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "ALAC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "AAC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 0,
+        "negative": 5
+      },
+      {
+        "type": "multi",
+        "label": {
+          "text": "FLAC",
+          "images": [],
+          "audios": []
+        },
+        "positive": 5,
+        "negative": 0
+      }
+    ]
+  }
+]

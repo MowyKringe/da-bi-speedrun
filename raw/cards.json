@@ -1,0 +1,4115 @@
+[
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000168511",
+  "title": "BI-аналитик",
+  "company": "Монетка",
+  "date": "2026-11-16T08:23:42+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Екатеринбург"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/superset",
+    "name": "Apache Superset"
+   },
+   {
+    "href": "/vacancies/skills/spark",
+    "name": "Apache Spark"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/vizualizatsiya",
+    "name": "Визуализация"
+   },
+   {
+    "href": "/vacancies/skills/matematicheskaya-statistika",
+    "name": "Математическая статистика"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000168140",
+  "title": "BI-аналитик (Power BI)",
+  "company": "ТехноГрупп",
+  "date": "2026-11-21T10:27:19+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": "от 195 000 до 220 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/mysql",
+    "name": "MySQL"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/microsoft-excel",
+    "name": "Microsoft Excel"
+   },
+   {
+    "href": "/vacancies/skills/power-query-m",
+    "name": "Power Query M"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/vizualizatsiya",
+    "name": "Визуализация"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170051",
+  "title": "Аналитик (BI-отчетность)",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T15:02:15+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Екатеринбург"
+  ],
+  "salary": null,
+  "predicted": "130 000 - 247 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/razrabotchik_bi",
+    "name": "BI"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169730",
+  "title": "BI аналитик",
+  "company": "Dodo Engineering",
+  "date": "2026-11-17T11:49:08+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "166 000 - 264 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/superset",
+    "name": "Apache Superset"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/tableau",
+    "name": "Tableau"
+   },
+   {
+    "href": "/vacancies/programmist_javascript",
+    "name": "JavaScript"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000168473",
+  "title": "Аналитик BI/SQL",
+  "company": "СОГАЗ",
+  "date": "2026-11-21T12:27:31+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "164 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_qlikview",
+    "name": "QlikView"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000165592",
+  "title": "Продуктовый аналитик",
+  "company": "Фарпост",
+  "date": "2026-11-22T08:27:33+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Владивосток"
+  ],
+  "salary": null,
+  "predicted": "163 000 - 259 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_c_sharp",
+    "name": "C#"
+   },
+   {
+    "href": "/vacancies/skills/xml",
+    "name": "XML"
+   },
+   {
+    "href": "/vacancies/skills/web",
+    "name": "Web"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_javascript",
+    "name": "JavaScript"
+   },
+   {
+    "href": "/vacancies/skills/pwa",
+    "name": "PWA"
+   },
+   {
+    "href": "/vacancies/skills/olap",
+    "name": "OLAP"
+   },
+   {
+    "href": "/vacancies/skills/visual-studio",
+    "name": "Visual Studio"
+   },
+   {
+    "href": "/vacancies/skills/vbscript",
+    "name": "VBScript"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170207",
+  "title": "BI Бизнес-партнер",
+  "company": "Abbott",
+  "date": "2026-11-17T12:58:53+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "77 000 - 264 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/administrator_ms_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170202",
+  "title": "Специалист по BI отчетности - аналитик",
+  "company": "Капитал Груп",
+  "date": "2026-11-17T12:57:00+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "169 000 - 267 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000166002",
+  "title": "Продуктовый аналитик в Путешествия",
+  "company": "Яндекс",
+  "date": "2026-11-16T14:27:16+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169748",
+  "title": "Продуктовый аналитик",
+  "company": "Astrum Entertainment",
+  "date": "2026-11-17T13:51:07+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "120 000 - 239 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/a-b-testing",
+    "name": "A/B тестирование"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170074",
+  "title": "Аналитик данных (HR-аналитика)",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T16:14:41+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "142 000 - 289 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169796",
+  "title": "Ведущий специалист по анализу данных в сфере рекламы",
+  "company": "Reddit",
+  "date": "2026-11-11T16:42:27+03:00",
+  "grade": "Lead",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "285 000 - 379 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/mashinnoe-obuchenie",
+    "name": "Машинное обучение"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169790",
+  "title": "Ведущий специалист по анализу данных, пользовательская экосистема",
+  "company": "Reddit",
+  "date": "2026-11-11T16:42:27+03:00",
+  "grade": "Lead",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "250 000 - 480 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/pytorch",
+    "name": "PyTorch"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169602",
+  "title": "Маркетинговый аналитик",
+  "company": "Inventive Retail Group",
+  "date": "2026-10-30T21:11:12+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "117 000 - 215 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/ya-metrika",
+    "name": "Яндекс.Метрика"
+   },
+   {
+    "href": "/vacancies/skills/google-analytics",
+    "name": "Google Analytics"
+   },
+   {
+    "href": "/vacancies/skills/appsflyer",
+    "name": "Appsflyer"
+   },
+   {
+    "href": "/vacancies/marketolog",
+    "name": "Интернет маркетинг"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000167043",
+  "title": "Старший продуктовый аналитик, Москва",
+  "company": "VK",
+  "date": "2026-11-22T09:27:18+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000155257",
+  "title": "Бизнес/Системный аналитик",
+  "company": "ИТ-компания «Лоция»",
+  "date": "2026-11-14T17:30:23+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "170 000 - 259 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/razrabotchik_dwh",
+    "name": "DWH"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/razrabotchik_bi",
+    "name": "BI"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/skills/kafka",
+    "name": "Apache Kafka"
+   },
+   {
+    "href": "/vacancies/skills/rabbitmq",
+    "name": "RabbitMQ"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169596",
+  "title": "Senior Data Analyst",
+  "company": "Employ City",
+  "date": "2026-11-20T11:35:39+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/mysql",
+    "name": "MySQL"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/confluence",
+    "name": "Confluence"
+   },
+   {
+    "href": "/vacancies/skills/jira",
+    "name": "Jira"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169542",
+  "title": "Аналитик 1С",
+  "company": "BGStaff",
+  "date": "2026-11-17T17:31:23+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 200 000 до 300 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170485",
+  "title": "Специалист - аналитик",
+  "company": "Главный радиочастотный центр",
+  "date": "2026-11-19T12:10:59+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "100 000 - 240 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/microsoft-visio",
+    "name": "Microsoft Visio"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000169747",
+  "title": "Продуктовый аналитик на мобильный проект",
+  "company": "Astrum Entertainment",
+  "date": "2026-11-17T13:51:07+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "85 000 - 239 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000166973",
+  "title": "BI-разработчик / Data-инженер / Проектная работа / АУТСТАФФ",
+  "company": "Extyl",
+  "date": "2026-11-19T11:27:43+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/airflow",
+    "name": "Apache Airflow"
+   },
+   {
+    "href": "/vacancies/skills/qliksense",
+    "name": "Qlik Sense"
+   },
+   {
+    "href": "/vacancies/programmist_qlikview",
+    "name": "QlikView"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/tableau",
+    "name": "Tableau"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000166997",
+  "title": "Менеджер по клиентской аналитике",
+  "company": "МегаФон",
+  "date": "2026-11-20T16:27:21+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170087",
+  "title": "Аналитик 1С",
+  "company": "ПИК",
+  "date": "2026-11-20T16:39:10+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "134 000 - 252 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnaya-analitika",
+    "name": "Системная аналитика"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000170077",
+  "title": "Аналитик данных",
+  "company": "ТЕХНОНИКОЛЬ",
+  "date": "2026-11-20T16:21:16+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "134 000 - 270 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/power-query-m",
+    "name": "Power Query M"
+   },
+   {
+    "href": "/vacancies/skills/llm",
+    "name": "LLM"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "1",
+  "file": "bi1",
+  "id": "1000163208",
+  "title": "Ведущий аналитик 1С (оперконтур)",
+  "company": "КОРУС Консалтинг",
+  "date": "2026-11-19T12:33:17+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "155 000 - 266 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/skills/sistemnaya-analitika",
+    "name": "Системная аналитика"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169859",
+  "title": "Team Lead HR-аналитики",
+  "company": "Петрович",
+  "date": "2026-11-19T12:26:41+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "170 000 - 223 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000170266",
+  "title": "AI аналитик данных",
+  "company": "MARSHALL",
+  "date": "2026-11-17T15:41:40+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "104 000 - 285 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/git",
+    "name": "Git"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169680",
+  "title": "Бизнес-аналитик (1С)",
+  "company": "ГУП «Московский метрополитен»",
+  "date": "2026-11-06T13:59:18+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "118 000 - 264 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/rabota-v-komande",
+    "name": "Работа в команде"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167762",
+  "title": "Fullstack-аналитика по Битрикс24",
+  "company": "Top Selection",
+  "date": "2026-11-17T11:29:53+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 250 000 до 270 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/razrabotchik_bitrix24",
+    "name": "Битрикс24"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167163",
+  "title": "Бизнес-аналитик",
+  "company": "Cloud.ru",
+  "date": "2026-11-21T16:27:25+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "130 000 - 257 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/llm",
+    "name": "LLM"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169591",
+  "title": "Ведущий бизнес аналитик",
+  "company": "СГМК",
+  "date": "2026-11-20T08:50:46+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Новокузнецк"
+  ],
+  "salary": null,
+  "predicted": "192 000 - 296 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   },
+   {
+    "href": "/vacancies/skills/vnedrenie-crm",
+    "name": "Внедрение CRM"
+   },
+   {
+    "href": "/vacancies/skills/modelirovanie",
+    "name": "Моделирование"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000170073",
+  "title": "Аналитик",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T16:14:22+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "116 000 - 248 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   },
+   {
+    "href": "/vacancies/skills/planirovanie",
+    "name": "Планирование"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169561",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-18T13:51:22+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "188 000 - 275 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/razrabotchik_dwh",
+    "name": "DWH"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169396",
+  "title": "Ведущий аналитик Directum RX",
+  "company": "Directum",
+  "date": "2026-11-19T14:27:19+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/issledovanie-polzovatelya",
+    "name": "Исследование пользователя"
+   },
+   {
+    "href": "/vacancies/skills/jtbd",
+    "name": "JTBD"
+   },
+   {
+    "href": "/vacancies/menedzher_po_produktu",
+    "name": "Управление продуктами"
+   },
+   {
+    "href": "/vacancies/skills/razrabotka-produkta",
+    "name": "Разработка продукта"
+   },
+   {
+    "href": "/vacancies/skills/prioritizaciya",
+    "name": "Приоритизация"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/skills/upravlenie-trebovaniyami-k-po",
+    "name": "Управление требованиями к ПО"
+   },
+   {
+    "href": "/vacancies/skills/proektirovanie-interfeysov",
+    "name": "Проектирование интерфейсов"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167266",
+  "title": "Аналитик данных",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:02+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "150 000 - 299 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169643",
+  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
+  "company": "Extyl",
+  "date": "2026-11-19T14:25:45+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/razrabotchik_dwh",
+    "name": "DWH"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/razrabotchik_etl",
+    "name": "ETL"
+   },
+   {
+    "href": "/vacancies/razrabotchik_bi",
+    "name": "BI"
+   },
+   {
+    "href": "/vacancies/programmist_1c",
+    "name": "Разработка под 1С"
+   },
+   {
+    "href": "/vacancies/skills/airflow",
+    "name": "Apache Airflow"
+   },
+   {
+    "href": "/vacancies/skills/simple-storage-service",
+    "name": "Объектное хранилище S3"
+   },
+   {
+    "href": "/vacancies/skills/apache",
+    "name": "Apache"
+   },
+   {
+    "href": "/vacancies/skills/clickhouse",
+    "name": "ClickHouse"
+   },
+   {
+    "href": "/vacancies/skills/git",
+    "name": "Git"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000170042",
+  "title": "Бизнес-аналитик (инфраструктура)",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T14:55:58+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "165 000 - 255 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/biznes-analitika",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000168841",
+  "title": "Системный аналитик ML",
+  "company": "ИнфоТеКС",
+  "date": "2026-11-15T15:27:18+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Рязань",
+   "Томск",
+   "Уфа"
+  ],
+  "salary": null,
+  "predicted": "145 000 - 225 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/mashinnoe-obuchenie",
+    "name": "Машинное обучение"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/skills/llm",
+    "name": "LLM"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169645",
+  "title": "Junior+ Product analyst (команда Content)",
+  "company": "Островок!",
+  "date": "2026-11-19T16:10:50+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "210 000 - 395 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/matematicheskaya-statistika",
+    "name": "Математическая статистика"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169733",
+  "title": "Аналитик данных (Drinkit)",
+  "company": "Dodo Engineering",
+  "date": "2026-11-17T11:49:15+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "177 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169957",
+  "title": "Аналитик (B2B продажи)",
+  "company": "ВсеИнструменты.ру",
+  "date": "2026-11-20T11:11:51+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "90 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/olap",
+    "name": "OLAP"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169363",
+  "title": "Аналитик 1С ((Middle+/Senior) / Аутстафф",
+  "company": "BGStaff",
+  "date": "2026-11-19T11:27:10+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "226 000 - 266 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/tehnicheskij_pisatel",
+    "name": "Техническая документация"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000169589",
+  "title": "Аналитик по ценообразованию",
+  "company": "deeplay",
+  "date": "2026-11-20T07:50:30+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "99 000 - 208 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/finansovaya-analitika",
+    "name": "Финансовая аналитика"
+   },
+   {
+    "href": "/vacancies/skills/modelirovanie",
+    "name": "Моделирование"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167268",
+  "title": "Аналитик данных - стажер (Data Governance)",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:04+03:00",
+  "grade": "Intern",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "65 000 - 87 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000168955",
+  "title": "Бизнес-аналитик (Senior)",
+  "company": "Top Selection",
+  "date": "2026-11-20T15:27:18+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 210 000 до 225 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167103",
+  "title": "Product Analyst | Cтарший продуктовый аналитик",
+  "company": "GRI",
+  "date": "2026-11-20T16:27:05+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "345 000 - 434 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167340",
+  "title": "Ведущий аналитик антифрод-систем",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:08+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "151 000 - 290 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000167269",
+  "title": "Системный аналитик DWH (Oracle)",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:12+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "302 000 - 336 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/razrabotchik_dwh",
+    "name": "DWH"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/oracle",
+    "name": "Oracle"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000168909",
+  "title": "Middle/Senior Data Analyst",
+  "company": "CHOICEIT",
+  "date": "2026-11-22T17:27:29+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Белград"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/a-b-testing",
+    "name": "A/B тестирование"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/spark",
+    "name": "Apache Spark"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "2",
+  "file": "bi2",
+  "id": "1000168923",
+  "title": "Аналитик 1С (финансы: РСБУ, МСФО, 1С:ДО), Аутстафф, удаленно",
+  "company": "BGStaff",
+  "date": "2026-11-18T13:27:14+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/tehnicheskij_pisatel",
+    "name": "Техническая документация"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000167664",
+  "title": "Менеджер аналитик CRM кампаний",
+  "company": "Globus",
+  "date": "2026-11-20T09:27:30+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "140 000 - 358 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169858",
+  "title": "Ведущий HR-аналитик",
+  "company": "Петрович",
+  "date": "2026-11-19T12:18:06+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "135 000 - 223 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/skills/microsoft-excel",
+    "name": "Microsoft Excel"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169560",
+  "title": "Senior Аналитик DWH / Аналитик данных",
+  "company": "Top Selection",
+  "date": "2026-11-18T13:26:10+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 210 000 до 225 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/oracle",
+    "name": "Oracle"
+   },
+   {
+    "href": "/vacancies/skills/greenplum",
+    "name": "Greenplum"
+   },
+   {
+    "href": "/vacancies/skills/postgresql",
+    "name": "PostgreSQL"
+   },
+   {
+    "href": "/vacancies/skills/hadoop",
+    "name": "Apache Hadoop"
+   },
+   {
+    "href": "/vacancies/razrabotchik_dwh",
+    "name": "DWH"
+   },
+   {
+    "href": "/vacancies/skills/kafka",
+    "name": "Apache Kafka"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000140395",
+  "title": "Системный аналитик",
+  "company": "IRLIX",
+  "date": "2026-11-20T14:27:25+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "310 000 - 368 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/sistemnaya-analitika",
+    "name": "Системная аналитика"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000168353",
+  "title": "Аналитик 1С",
+  "company": "Top Selection",
+  "date": "2026-11-19T14:27:18+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 200 000 до 220 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169626",
+  "title": "Product Analyst Авиасейлс ОТА",
+  "company": "Aviasales.ru",
+  "date": "2026-11-17T15:38:42+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "167 000 - 260 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/produktovaya-analitika",
+    "name": "Продуктовая аналитика"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000167663",
+  "title": "Бизнес-аналитик (Кампейн менеджер)",
+  "company": "Globus",
+  "date": "2026-11-20T09:27:30+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "130 000 - 257 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/teradata",
+    "name": "Teradata"
+   },
+   {
+    "href": "/vacancies/skills/sas",
+    "name": "SAS"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000158879",
+  "title": "Системный аналитик",
+  "company": "Synapse AI",
+  "date": "2026-11-18T17:09:23+03:00",
+  "grade": "Intern",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург",
+   "Новосибирск"
+  ],
+  "salary": "от 130 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000167248",
+  "title": "Системный аналитик",
+  "company": "Базис",
+  "date": "2026-11-23T07:27:16+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Нижний Новгород"
+  ],
+  "salary": null,
+  "predicted": "160 000 - 245 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000168348",
+  "title": "Системный аналитик",
+  "company": "Top Selection",
+  "date": "2026-11-19T13:27:11+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": "от 230 000 до 280 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/restful-api",
+    "name": "RESTful API"
+   },
+   {
+    "href": "/vacancies/skills/javascript-xml-rest-api",
+    "name": "JSON"
+   },
+   {
+    "href": "/vacancies/skills/llm",
+    "name": "LLM"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000168922",
+  "title": "Системный аналитик",
+  "company": "Top Selection",
+  "date": "2026-11-18T13:27:15+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 250 000 до 270 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/openapi-specification",
+    "name": "OpenAPI Specification"
+   },
+   {
+    "href": "/vacancies/skills/postgresql",
+    "name": "PostgreSQL"
+   },
+   {
+    "href": "/vacancies/skills/redis",
+    "name": "Redis"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000168181",
+  "title": "Системный аналитик",
+  "company": "Top Selection",
+  "date": "2026-11-17T17:29:49+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 220 000 до 250 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169186",
+  "title": "Системный аналитик DWH (middle)",
+  "company": "S7 TechLab",
+  "date": "2026-11-19T12:54:40+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "157 000 - 286 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169401",
+  "title": "Системный аналитик",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-19T17:27:05+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/microservices",
+    "name": "Микросервисная архитектура"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169402",
+  "title": "Системный аналитик",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-19T17:27:05+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/microservices",
+    "name": "Микросервисная архитектура"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000170328",
+  "title": "Системный аналитик",
+  "company": "SLOY.AI",
+  "date": "2026-11-18T10:54:34+03:00",
+  "grade": "Intern",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург",
+   "Екатеринбург"
+  ],
+  "salary": "до 125 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/postgresql",
+    "name": "PostgreSQL"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/mysql",
+    "name": "MySQL"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169414",
+  "title": "Аналитик DWH",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-20T16:27:07+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/razrabotchik_dwh",
+    "name": "DWH"
+   },
+   {
+    "href": "/vacancies/skills/greenplum",
+    "name": "Greenplum"
+   },
+   {
+    "href": "/vacancies/skills/airflow",
+    "name": "Apache Airflow"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000170327",
+  "title": "Системный аналитик",
+  "company": "ЛБА Консалтинг",
+  "date": "2026-11-19T10:25:58+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": "от 150 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/skills/javascript-xml-rest-api",
+    "name": "JSON"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169440",
+  "title": "Системный аналитик",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-21T12:27:19+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "287 000 - 356 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/jira",
+    "name": "Jira"
+   },
+   {
+    "href": "/vacancies/skills/confluence",
+    "name": "Confluence"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/kafka",
+    "name": "Apache Kafka"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000166843",
+  "title": "Системный аналитик",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-23T11:43:36+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/postgresql",
+    "name": "PostgreSQL"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000169734",
+  "title": "Аналитик данных",
+  "company": "Dodo Engineering",
+  "date": "2026-11-17T11:49:09+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "177 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000168182",
+  "title": "Бизнес - аналитик 1С",
+  "company": "Top Selection",
+  "date": "2026-11-17T17:33:01+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 245 000 до 264 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/restful-api",
+    "name": "RESTful API"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/skills/javascript-xml-rest-api",
+    "name": "JSON"
+   },
+   {
+    "href": "/vacancies/skills/xml",
+    "name": "XML"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000170262",
+  "title": "Системный аналитик 1С",
+  "company": "MARSHALL",
+  "date": "2026-11-17T15:32:46+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "114 000 - 240 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000167342",
+  "title": "Главный системный аналитик",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:08+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Екатеринбург"
+  ],
+  "salary": null,
+  "predicted": "97 000 - 302 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/kafka",
+    "name": "Apache Kafka"
+   },
+   {
+    "href": "/vacancies/skills/rabbitmq",
+    "name": "RabbitMQ"
+   }
+  ]
+ },
+ {
+  "q": "BI",
+  "page": "3",
+  "file": "bi3",
+  "id": "1000170362",
+  "title": "Ведущий процессный аналитик",
+  "company": "ИТ-компания «Лоция»",
+  "date": "2026-11-18T12:17:02+03:00",
+  "grade": "Lead",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "315 000 - 440 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/camunda",
+    "name": "Camunda"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000165592",
+  "title": "Продуктовый аналитик",
+  "company": "Фарпост",
+  "date": "2026-11-22T08:27:33+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Владивосток"
+  ],
+  "salary": null,
+  "predicted": "163 000 - 259 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_c_sharp",
+    "name": "C#"
+   },
+   {
+    "href": "/vacancies/skills/xml",
+    "name": "XML"
+   },
+   {
+    "href": "/vacancies/skills/web",
+    "name": "Web"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_javascript",
+    "name": "JavaScript"
+   },
+   {
+    "href": "/vacancies/skills/pwa",
+    "name": "PWA"
+   },
+   {
+    "href": "/vacancies/skills/olap",
+    "name": "OLAP"
+   },
+   {
+    "href": "/vacancies/skills/visual-studio",
+    "name": "Visual Studio"
+   },
+   {
+    "href": "/vacancies/skills/vbscript",
+    "name": "VBScript"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000166002",
+  "title": "Продуктовый аналитик в Путешествия",
+  "company": "Яндекс",
+  "date": "2026-11-16T14:27:16+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167043",
+  "title": "Старший продуктовый аналитик, Москва",
+  "company": "VK",
+  "date": "2026-11-22T09:27:18+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169748",
+  "title": "Продуктовый аналитик",
+  "company": "Astrum Entertainment",
+  "date": "2026-11-17T13:51:07+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "120 000 - 239 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/a-b-testing",
+    "name": "A/B тестирование"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169747",
+  "title": "Продуктовый аналитик на мобильный проект",
+  "company": "Astrum Entertainment",
+  "date": "2026-11-17T13:51:07+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "85 000 - 239 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167145",
+  "title": "Старший аналитик продуктовых процессов",
+  "company": "Cloud.ru",
+  "date": "2026-11-21T16:27:21+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "162 000 - 330 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/jira",
+    "name": "Jira"
+   },
+   {
+    "href": "/vacancies/skills/llm",
+    "name": "LLM"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167103",
+  "title": "Product Analyst | Cтарший продуктовый аналитик",
+  "company": "GRI",
+  "date": "2026-11-20T16:27:05+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "345 000 - 434 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000170538",
+  "title": "Продуктовый аналитик в команду FBW",
+  "company": "RWB",
+  "date": "2026-11-19T17:28:35+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "203 000 - 283 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/postgresql",
+    "name": "PostgreSQL"
+   },
+   {
+    "href": "/vacancies/skills/clickhouse",
+    "name": "ClickHouse"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/pandas",
+    "name": "Pandas"
+   },
+   {
+    "href": "/vacancies/skills/gitlab",
+    "name": "GitLab"
+   },
+   {
+    "href": "/vacancies/skills/kafka",
+    "name": "Apache Kafka"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167365",
+  "title": "Продуктовый аналитик",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:20+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "180 000 - 350 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/clickhouse",
+    "name": "ClickHouse"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/oracle",
+    "name": "Oracle"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167367",
+  "title": "Продуктовый аналитик",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:20+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "180 000 - 350 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167368",
+  "title": "Продуктовый аналитик",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:20+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "180 000 - 350 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000167366",
+  "title": "Продуктовый аналитик",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:20+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "180 000 - 350 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/clickhouse",
+    "name": "ClickHouse"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/oracle",
+    "name": "Oracle"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169626",
+  "title": "Product Analyst Авиасейлс ОТА",
+  "company": "Aviasales.ru",
+  "date": "2026-11-17T15:38:42+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "167 000 - 260 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/produktovaya-analitika",
+    "name": "Продуктовая аналитика"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169790",
+  "title": "Ведущий специалист по анализу данных, пользовательская экосистема",
+  "company": "Reddit",
+  "date": "2026-11-11T16:42:27+03:00",
+  "grade": "Lead",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "250 000 - 480 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/pytorch",
+    "name": "PyTorch"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169796",
+  "title": "Ведущий специалист по анализу данных в сфере рекламы",
+  "company": "Reddit",
+  "date": "2026-11-11T16:42:27+03:00",
+  "grade": "Lead",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "285 000 - 379 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/mashinnoe-obuchenie",
+    "name": "Машинное обучение"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169602",
+  "title": "Маркетинговый аналитик",
+  "company": "Inventive Retail Group",
+  "date": "2026-10-30T21:11:12+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "117 000 - 215 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/ya-metrika",
+    "name": "Яндекс.Метрика"
+   },
+   {
+    "href": "/vacancies/skills/google-analytics",
+    "name": "Google Analytics"
+   },
+   {
+    "href": "/vacancies/skills/appsflyer",
+    "name": "Appsflyer"
+   },
+   {
+    "href": "/vacancies/marketolog",
+    "name": "Интернет маркетинг"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169524",
+  "title": "Продуктовый аналитик (ТОиР)",
+  "company": "НЛМК ИТ",
+  "date": "2026-11-16T12:56:08+03:00",
+  "grade": "Lead",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "437 000 - 547 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169645",
+  "title": "Junior+ Product analyst (команда Content)",
+  "company": "Островок!",
+  "date": "2026-11-19T16:10:50+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "210 000 - 395 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/matematicheskaya-statistika",
+    "name": "Математическая статистика"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000170485",
+  "title": "Специалист - аналитик",
+  "company": "Главный радиочастотный центр",
+  "date": "2026-11-19T12:10:59+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "100 000 - 240 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/microsoft-visio",
+    "name": "Microsoft Visio"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000163208",
+  "title": "Ведущий аналитик 1С (оперконтур)",
+  "company": "КОРУС Консалтинг",
+  "date": "2026-11-19T12:33:17+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "155 000 - 266 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/skills/sistemnaya-analitika",
+    "name": "Системная аналитика"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169396",
+  "title": "Ведущий аналитик Directum RX",
+  "company": "Directum",
+  "date": "2026-11-19T14:27:19+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/issledovanie-polzovatelya",
+    "name": "Исследование пользователя"
+   },
+   {
+    "href": "/vacancies/skills/jtbd",
+    "name": "JTBD"
+   },
+   {
+    "href": "/vacancies/menedzher_po_produktu",
+    "name": "Управление продуктами"
+   },
+   {
+    "href": "/vacancies/skills/razrabotka-produkta",
+    "name": "Разработка продукта"
+   },
+   {
+    "href": "/vacancies/skills/prioritizaciya",
+    "name": "Приоритизация"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/skills/upravlenie-trebovaniyami-k-po",
+    "name": "Управление требованиями к ПО"
+   },
+   {
+    "href": "/vacancies/skills/proektirovanie-interfeysov",
+    "name": "Проектирование интерфейсов"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000168511",
+  "title": "BI-аналитик",
+  "company": "Монетка",
+  "date": "2026-11-16T08:23:42+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Екатеринбург"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/superset",
+    "name": "Apache Superset"
+   },
+   {
+    "href": "/vacancies/skills/spark",
+    "name": "Apache Spark"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/vizualizatsiya",
+    "name": "Визуализация"
+   },
+   {
+    "href": "/vacancies/skills/matematicheskaya-statistika",
+    "name": "Математическая статистика"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000170087",
+  "title": "Аналитик 1С",
+  "company": "ПИК",
+  "date": "2026-11-20T16:39:10+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "134 000 - 252 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnaya-analitika",
+    "name": "Системная аналитика"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000170074",
+  "title": "Аналитик данных (HR-аналитика)",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T16:14:41+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "142 000 - 289 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "1",
+  "file": "pa1",
+  "id": "1000169659",
+  "title": "Аналитик поддержки продуктов Naumen SMP",
+  "company": "Naumen",
+  "date": "2026-11-20T11:30:49+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "95 000 - 238 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/http",
+    "name": "HTTP"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169680",
+  "title": "Бизнес-аналитик (1С)",
+  "company": "ГУП «Московский метрополитен»",
+  "date": "2026-11-06T13:59:18+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "118 000 - 264 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/rabota-v-komande",
+    "name": "Работа в команде"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000167762",
+  "title": "Fullstack-аналитика по Битрикс24",
+  "company": "Top Selection",
+  "date": "2026-11-17T11:29:53+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": "от 250 000 до 270 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/razrabotchik_bitrix24",
+    "name": "Битрикс24"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000168473",
+  "title": "Аналитик BI/SQL",
+  "company": "СОГАЗ",
+  "date": "2026-11-21T12:27:31+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "164 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_qlikview",
+    "name": "QlikView"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000170266",
+  "title": "AI аналитик данных",
+  "company": "MARSHALL",
+  "date": "2026-11-17T15:41:40+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "104 000 - 285 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/git",
+    "name": "Git"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169591",
+  "title": "Ведущий бизнес аналитик",
+  "company": "СГМК",
+  "date": "2026-11-20T08:50:46+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Новокузнецк"
+  ],
+  "salary": null,
+  "predicted": "192 000 - 296 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   },
+   {
+    "href": "/vacancies/skills/vnedrenie-crm",
+    "name": "Внедрение CRM"
+   },
+   {
+    "href": "/vacancies/skills/modelirovanie",
+    "name": "Моделирование"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169363",
+  "title": "Аналитик 1С ((Middle+/Senior) / Аутстафф",
+  "company": "BGStaff",
+  "date": "2026-11-19T11:27:10+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": "226 000 - 266 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/opisanie-biznes-protsessov",
+    "name": "Описание бизнес-процессов"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/tehnicheskij_pisatel",
+    "name": "Техническая документация"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000166997",
+  "title": "Менеджер по клиентской аналитике",
+  "company": "МегаФон",
+  "date": "2026-11-20T16:27:21+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000170042",
+  "title": "Бизнес-аналитик (инфраструктура)",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T14:55:58+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "165 000 - 255 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/biznes-analitika",
+    "name": "Бизнес аналитика"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000168841",
+  "title": "Системный аналитик ML",
+  "company": "ИнфоТеКС",
+  "date": "2026-11-15T15:27:18+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Рязань",
+   "Томск",
+   "Уфа"
+  ],
+  "salary": null,
+  "predicted": "145 000 - 225 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/mashinnoe-obuchenie",
+    "name": "Машинное обучение"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/skills/llm",
+    "name": "LLM"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169957",
+  "title": "Аналитик (B2B продажи)",
+  "company": "ВсеИнструменты.ру",
+  "date": "2026-11-20T11:11:51+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "90 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/olap",
+    "name": "OLAP"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169596",
+  "title": "Senior Data Analyst",
+  "company": "Employ City",
+  "date": "2026-11-20T11:35:39+03:00",
+  "grade": "Senior",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/mysql",
+    "name": "MySQL"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/confluence",
+    "name": "Confluence"
+   },
+   {
+    "href": "/vacancies/skills/jira",
+    "name": "Jira"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000167663",
+  "title": "Бизнес-аналитик (Кампейн менеджер)",
+  "company": "Globus",
+  "date": "2026-11-20T09:27:30+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "130 000 - 257 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/teradata",
+    "name": "Teradata"
+   },
+   {
+    "href": "/vacancies/skills/sas",
+    "name": "SAS"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000167248",
+  "title": "Системный аналитик",
+  "company": "Базис",
+  "date": "2026-11-23T07:27:16+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Нижний Новгород"
+  ],
+  "salary": null,
+  "predicted": "160 000 - 245 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169401",
+  "title": "Системный аналитик",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-19T17:27:05+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/microservices",
+    "name": "Микросервисная архитектура"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169402",
+  "title": "Системный аналитик",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-19T17:27:05+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/rest",
+    "name": "REST"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   },
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/microservices",
+    "name": "Микросервисная архитектура"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169589",
+  "title": "Аналитик по ценообразованию",
+  "company": "deeplay",
+  "date": "2026-11-20T07:50:30+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "99 000 - 208 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/finansovaya-analitika",
+    "name": "Финансовая аналитика"
+   },
+   {
+    "href": "/vacancies/skills/modelirovanie",
+    "name": "Моделирование"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000168923",
+  "title": "Аналитик 1С (финансы: РСБУ, МСФО, 1С:ДО), Аутстафф, удаленно",
+  "company": "BGStaff",
+  "date": "2026-11-18T13:27:14+03:00",
+  "grade": "Senior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [],
+  "salary": null,
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/skills/1s-erp",
+    "name": "1C: ERP"
+   },
+   {
+    "href": "/vacancies/biznes_analitik",
+    "name": "Бизнес аналитика"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/tehnicheskij_pisatel",
+    "name": "Техническая документация"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000167266",
+  "title": "Аналитик данных",
+  "company": "МТС Банк",
+  "date": "2026-11-17T17:46:02+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "150 000 - 299 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000167664",
+  "title": "Менеджер аналитик CRM кампаний",
+  "company": "Globus",
+  "date": "2026-11-20T09:27:30+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "140 000 - 358 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000168140",
+  "title": "BI-аналитик (Power BI)",
+  "company": "ТехноГрупп",
+  "date": "2026-11-21T10:27:19+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Москва"
+  ],
+  "salary": "от 195 000 до 220 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/mysql",
+    "name": "MySQL"
+   },
+   {
+    "href": "/vacancies/skills/powerbi",
+    "name": "PowerBI"
+   },
+   {
+    "href": "/vacancies/skills/microsoft-excel",
+    "name": "Microsoft Excel"
+   },
+   {
+    "href": "/vacancies/skills/power-query-m",
+    "name": "Power Query M"
+   },
+   {
+    "href": "/vacancies/skills/data_analisys",
+    "name": "Анализ данных"
+   },
+   {
+    "href": "/vacancies/skills/vizualizatsiya",
+    "name": "Визуализация"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169734",
+  "title": "Аналитик данных",
+  "company": "Dodo Engineering",
+  "date": "2026-11-17T11:49:09+03:00",
+  "grade": "",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва",
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "177 000 - 300 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000168625",
+  "title": "Системный аналитик",
+  "company": "ITK academy",
+  "date": "2026-11-23T09:28:34+03:00",
+  "grade": "Junior",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Нижний Новгород"
+  ],
+  "salary": "от 100 000 до 130 000 ₽",
+  "predicted": null,
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   },
+   {
+    "href": "/vacancies/skills/analiz-trebovaniy",
+    "name": "Анализ требований"
+   },
+   {
+    "href": "/vacancies/skills/razrabotka-tz",
+    "name": "Разработка ТЗ"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   },
+   {
+    "href": "/vacancies/skills/soap",
+    "name": "SOAP"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000169850",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "date": "2026-11-19T11:37:16+03:00",
+  "grade": "Middle",
+  "format": [
+   "Можно удалённо"
+  ],
+  "cities": [
+   "Москва"
+  ],
+  "salary": null,
+  "predicted": "166 000 - 250 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/skills/oracle",
+    "name": "Oracle"
+   },
+   {
+    "href": "/vacancies/skills/oracle-plsql",
+    "name": "Oracle PL/SQL"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000168842",
+  "title": "Системный аналитик",
+  "company": "ИнфоТеКС",
+  "date": "2026-11-15T15:27:18+03:00",
+  "grade": "Middle",
+  "format": [],
+  "cities": [
+   "Пенза"
+  ],
+  "salary": null,
+  "predicted": "157 000 - 254 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/skills/sistemnyy-analiz",
+    "name": "Системный анализ"
+   },
+   {
+    "href": "/vacancies/skills/bpmn",
+    "name": "BPMN"
+   },
+   {
+    "href": "/vacancies/skills/uml",
+    "name": "UML"
+   }
+  ]
+ },
+ {
+  "q": "PA",
+  "page": "2",
+  "file": "pa2",
+  "id": "1000170073",
+  "title": "Аналитик",
+  "company": "Деловые Линии",
+  "date": "2026-11-20T16:14:22+03:00",
+  "grade": "",
+  "format": [],
+  "cities": [
+   "Санкт-Петербург"
+  ],
+  "salary": null,
+  "predicted": "116 000 - 248 000 ₽",
+  "tags": [
+   {
+    "href": "/vacancies/programmist_sql",
+    "name": "SQL"
+   },
+   {
+    "href": "/vacancies/programmist_python",
+    "name": "Python"
+   },
+   {
+    "href": "/vacancies/skills/bazy-dannyh",
+    "name": "Базы данных"
+   },
+   {
+    "href": "/vacancies/skills/planirovanie",
+    "name": "Планирование"
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+rows: 125  total tag instances: 436
+avg tags/card: 3.49
+cards with 1 tag: 26
+cards with 2 tags: 23
+cards with <=2 tags: 49
+cards with 10+ tags: 3
+
+grade x remote (sanity):
+  Intern = 6
+  Junior = 5
+  Middle = 21
+  Senior = 37
+  Lead = 9
+  (none) = 47
+
+titles containing 'Аналитик данных' exactly: 10
+titles containing 'аналитик' (any): 121

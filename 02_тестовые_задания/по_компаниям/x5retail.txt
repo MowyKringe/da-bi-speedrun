@@ -1,0 +1,135 @@
+Задача 1
+"Дана строка, нужно вернуть индекс первой неповторяющейся буквы либо -1 если такой нет"
+
+Input: s = ""
+Output: 0
+
+Input: s = ""loveleetcode""
+Output: 2
+
+Input: s = ""aabb""
+Output: -1
+
+
+def first_unique_char(s: str) -> int:
+    char_count = {}
+
+    for char in enumerate(s):
+        char_count[char] = char_count.get(char, 0) + 1
+
+    for i, char in enumerate(s):
+        if char_count[char] == 1:
+            return i
+
+    return -1
+
+
+Задача 2
+
+Идёт игра в русскую рулетку. В барабане револьвера шесть гнезд для патронов,
+в которые вставлено два патрона в соседние гнезда.
+Игрок вращает барабан, подносит пистолет к виску и нажимает на спусковой крючок.
+Щелк! Повезло! Игроку необходимо еще раз нажать на крючок. 
+Что ему лучше сделать: снова провернуть барабан или сразу нажать курок?
+
+
+
+1 / 3 (2 / 3)
+
+2 / 5 (3 / 5)
+1 1 0 0 0 0 
+
+-- 1 1 0 0 0 0
+0 1 1 0 0 0
+0 0 1 1 0 0
+0 0 0 1 1 0
+0 0 0 0 1 1
+-- 1 0 0 0 0 1
+
+0.25 0.75
+
+
+Дана функция rnd2, которая с вероятностью 1/2 возвращает 0 или 1.
+Написать функцию rnd3, которая будет использовать функцию rnd2 и возвращать с равной вероятностью числа 0, 1 или 2.
+
+
+
+
+
+def rnd2():
+    return random.randint(0, 1)
+
+def rnd3():
+    while True:
+        a = rnd2() 
+        b = rnd2()
+        num = a * 2 + b
+        if num <= 2:
+            return num
+
+
+
+SQL. Задача 3
+
+orders
++----------------+
+| order_id       |
+| date_time      |
+| amount         |
+| customer_id    |
++----------------+
+
+customer
++----------------+
+| customer_id    |
+| fio            |
+| age            |
++----------------+
+
+а) Вернуть таблицу, содержащую покупателей в возрасте от 35 до 40 лет
+и имеющих минимум 5 покупок.
+
+WITH total_o AS (
+    SELECT
+        customer_id,
+        COUNT(order_id) AS total_orders
+    FROM
+        orders
+    GROUP BY 1
+    HAVING COUNT(order_id) >= 5
+)
+SELECT
+    customer_id,
+    fio,
+    age
+FROM
+    customer
+WHERE
+    age BETWEEN (35 AND 40)
+    AND customer_id IN (SELECT DISTINCT customer_id FROM total_o);
+
+
+
+"""
+Для каждого покупателя найти максимальный интервал между заказами в днях.
+"""
+
+
+WITH order_intervals AS (
+    SELECT
+        customer_id
+        julanday(date_time) - julanday(LAG(date_time) 
+        OVER(PARTITION BY customer_id ORDER BY date_time)) AS interval
+    FROM 
+        orders
+)
+SELECT
+    c.customer_id,
+    c.fio,
+    MAX(o.interval) AS max_day_interval
+FROM
+    order_intervals o
+    LEFT JOIN customer c ON o.customer_id=c.customer_id
+GROUP BY 1, 2
+
+

@@ -1,0 +1,54 @@
+page,pos,job_id,title,company,company_domain,location_raw,posted_raw,card_tag
+DA_p1,1,4465009312,Operations Data & Investigation Supervisor,RATP Dev Mobility Cairo,eg,"2 ST, Sverdlovsk, Russia",1 month ago,
+DA_p1,2,4342292223,M&A Research & Data Analyst,Jonas Software,ca,"Uk, Irkutsk, Russia",1 month ago,
+DA_p1,3,4445888185,Data Management & Infrastructure Associate,Novartis,ch,Moscow Metropolitan Area,4 days ago,Actively Hiring
+DA_p1,4,4475780522,Commercial & V&A Field Excellence Manager,Novartis,ch,Moscow Metropolitan Area,2 days ago,Actively Hiring
+DA_p1,5,4489719509,Менеджер по управлению ассортиментом/ Продуктовый аналитик,ООО Виго,ru,Nizhny Novgorod Metropolitan Area,6 days ago,Be an early applicant
+DA_p1,6,4486857714,Consultant,Yakov and Partners,ru,"Moscow, Moscow City, Russia",2 weeks ago,
+DA_p1,7,4489089455,Финансовый аналитик,ИТ Контакт,ru,"St Petersburg City, Russia",1 week ago,Be an early applicant
+DA_p1,8,4487023374,Финансовый аналитик/Financial analyst,Abbott,us,"Moscow, Moscow City, Russia",4 days ago,Actively Hiring
+DA_p1,9,4475880622,Аналитик по бизнес планированию,Sandoz,ch,Moscow Metropolitan Area,5 days ago,Actively Hiring
+DA_p1,10,4474331837,Менеджер проектов бизнес подразделения (Гастро),Abbott,us,"Moscow, Moscow City, Russia",1 month ago,Actively Hiring
+DA_p2,1,4490883017,Management Trainee Officer Channel Chinese Speaker,Transsion,cn,"Karachi, Orenburg, Russia",5 days ago,Be an early applicant
+DA_p2,2,4489213130,"Business Development Manager, Central Asia & Russia",China Mobile International Limited,cn,"Moscow City, Russia",1 week ago,Actively Hiring
+DA_p2,3,4478977762,Regional Finance Officer - Moscow based,Etihad,ae,"Moscow, Moscow City, Russia",3 weeks ago,Actively Hiring
+DA_p2,4,4488978476,Agentic Ontology Software Engineer,Lockheed Martin,us,"Ak-Durug, Tuva, Russia",1 week ago,Be an early applicant
+DA_p2,5,4462298830,"Customer Success Manager, Partnerships",Xsolla,us,"Vladivostok, Primorye, Russia",1 week ago,Actively Hiring
+DA_p2,6,4466080509,Эксперт по внедрению цифровых сервисов,Syngenta,ch,"Samara, Samara, Russia",2 months ago,Be an early applicant
+DA_p2,7,4488983193,Lead Data Engineer,Lockheed Martin,us,"Ak-Durug, Tuva, Russia",1 week ago,Be an early applicant
+DA_p2,8,4490715400,Региональный технический эксперт,Syngenta,ch,"Stavropol, Stavropol, Russia",1 week ago,Be an early applicant
+DA_p2,9,4470931408,Product Engineer,The Flex,uk,"Kosovo, Tver', Russia",2 months ago,
+DA_p2,10,4465050391,Channel Marketing Specialist,UGREEN GROUP LIMITED,cn,Russia,3 weeks ago,Actively Hiring
+BI_p1,1,4445888185,Data Management & Infrastructure Associate,Novartis,ch,Moscow Metropolitan Area,4 days ago,Actively Hiring
+BI_p1,2,4465009312,Operations Data & Investigation Supervisor,RATP Dev Mobility Cairo,eg,"2 ST, Sverdlovsk, Russia",1 month ago,
+BI_p1,3,4342292223,M&A Research & Data Analyst,Jonas Software,ca,"Uk, Irkutsk, Russia",1 month ago,
+BI_p1,4,4486857714,Consultant,Yakov and Partners,ru,"Moscow, Moscow City, Russia",2 weeks ago,
+BI_p1,5,4475780522,Commercial & V&A Field Excellence Manager,Novartis,ch,Moscow Metropolitan Area,2 days ago,Actively Hiring
+BI_p1,6,4474331837,Менеджер проектов бизнес подразделения (Гастро),Abbott,us,"Moscow, Moscow City, Russia",1 month ago,Actively Hiring
+BI_p1,7,4475880622,Аналитик по бизнес планированию,Sandoz,ch,Moscow Metropolitan Area,5 days ago,Actively Hiring
+BI_p1,8,4492288328,Бизнес-аналитик,Primari,ru,"Chelyabinsk, Chelyabinsk, Russia",4 days ago,Be an early applicant
+BI_p1,9,4487023374,Финансовый аналитик/Financial analyst,Abbott,us,"Moscow, Moscow City, Russia",4 days ago,Actively Hiring
+BI_p1,10,4489719509,Менеджер по управлению ассортиментом/ Продуктовый аналитик,ООО Виго,ru,Nizhny Novgorod Metropolitan Area,6 days ago,Be an early applicant
+BI_p2,1,4489213130,"Business Development Manager, Central Asia & Russia",China Mobile International Limited,cn,"Moscow City, Russia",1 week ago,Actively Hiring
+BI_p2,2,4490883017,Management Trainee Officer Channel Chinese Speaker,Transsion,cn,"Karachi, Orenburg, Russia",5 days ago,Be an early applicant
+BI_p2,3,4492919791,Менеджер по внедрению цифровых сервисов,Syngenta,ch,"Voronezh, Voronezh, Russia",2 days ago,Actively Hiring
+BI_p2,4,4491824999,Senior Manufacturing Engineer,Wellspect HealthCare,se,"Kazan, Tatarstan, Russia",4 days ago,Be an early applicant
+BI_p2,5,4474343385,Менеджер проектов отдела розничных продаж,Abbott,us,"Moscow, Moscow City, Russia",1 month ago,Actively Hiring
+BI_p2,6,4489594107,CoE of BSA,ИТ Контакт,ru,"St Petersburg City, Russia",1 week ago,Be an early applicant
+BI_p2,7,4443263638,Category Manager,JD.COM,cn,"Mys, Omsk, Russia",1 week ago,Actively Hiring
+RU_p1,1,4342292223,M&A Research & Data Analyst,Jonas Software,ca,"Uk, Irkutsk, Russia",1 month ago,
+RU_p1,2,4465009312,Operations Data & Investigation Supervisor,RATP Dev Mobility Cairo,eg,"2 ST, Sverdlovsk, Russia",1 month ago,
+RU_p1,3,4445888185,Data Management & Infrastructure Associate,Novartis,ch,Moscow Metropolitan Area,4 days ago,Actively Hiring
+RU_p1,4,4475780522,Commercial & V&A Field Excellence Manager,Novartis,ch,Moscow Metropolitan Area,2 days ago,Actively Hiring
+RU_p1,5,4489719509,Менеджер по управлению ассортиментом/ Продуктовый аналитик,ООО Виго,ru,Nizhny Novgorod Metropolitan Area,6 days ago,Be an early applicant
+RU_p1,6,4486857714,Consultant,Yakov and Partners,ru,"Moscow, Moscow City, Russia",2 weeks ago,
+RU_p1,7,4489089455,Финансовый аналитик,ИТ Контакт,ru,"St Petersburg City, Russia",1 week ago,Be an early applicant
+RU_p1,8,4487023374,Финансовый аналитик/Financial analyst,Abbott,us,"Moscow, Moscow City, Russia",4 days ago,Actively Hiring
+RU_p1,9,4474331837,Менеджер проектов бизнес подразделения (Гастро),Abbott,us,"Moscow, Moscow City, Russia",1 month ago,Actively Hiring
+RU_p1,10,4475880622,Аналитик по бизнес планированию,Sandoz,ch,Moscow Metropolitan Area,5 days ago,Actively Hiring
+SRCH,11,4466221827,Project Controls Associate,ENFRA,us,"Us-Kyuyele, Sakha, Russia",2 months ago,
+SRCH,12,4490318319,Slot Game Mathematician (Slots & Crash),SquidX Games,xx,Russia,1 week ago,Be an early applicant
+SRCH,13,4492367101,Главный экономист ПЭО в УК крупного агрохолдинга,Крупный ГЧП инфраструктурный проект,ru,"Moscow City, Russia",17 hours ago,Be an early applicant
+SRCH,14,4443263638,Category Manager,JD.COM,cn,"Mys, Omsk, Russia",1 week ago,Actively Hiring
+SRCH,15,4492288328,Бизнес-аналитик,Primari,ru,"Chelyabinsk, Chelyabinsk, Russia",4 days ago,Be an early applicant
+SRCH,16,4490312851,Stage de Master 2 (INRAE),INRAE,fr,"",,

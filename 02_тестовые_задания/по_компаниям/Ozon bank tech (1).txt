@@ -1,0 +1,191 @@
+SQL и БД вопросы:
+1) Зачем нужна конструкция with? Она оптимизирует скорость выполнения или нет?
+2) Расскажи про план запроса, каким оператором его можно посмотреть?
+3) Что такое оконные функции и для чего они нужны? Приведи примеры
+4) Что такое DDL?
+5) Разница между TRUNCATE и DROP 
+6) Логический порядок исполнения запроса в SQL
+7) Разница между колоночными и строковыми БД. В чем + и -
+8) Отличие view и table, когда логичнее создавать view?
+9) Что такое партиции и для чего они нужны? Это физический метод или логический метод для оптимизации?
+
+
+Статистика:
+1) Что такое ЦПТ? Для чего используется и почему так важна? Где используем как аналитики?
+2) Какие стат критерии знаешь, когда они применимы и для каких метрик?
+
+
+Лайвкодинг (можно гуглить и тд):
+------------PYTHON
+Дано
+1) Словарь gmv_x_users, внутри которого есть пара клиент и его gmv: 
+|--user_id --ключ клиента--|
+|--gmv--значение --| 
+gmv_x_users = {1: 100, 2: 100, 3: 300, 4: 400, 5: 700, 6:0} 
+
+2) Тестовый список клиентов 
+test_users = [1,2,6] 
+
+3) Список клиентов контроля не определен
+НО! клиенты, которые находятся вне тестовой группы, но встречаются в gmv_x_users, считаем, что находятся в контроле 
+Задание
+Посчитайте ARPU по тестовой и контрольной группе. где арпу = сумма gmv / кол-во клиентов в группе
+
+
+-- dict: gmv_x_users
+-- list: test_users
+
+# Делим на тест и контроль 
+test_group = {user: gmv_x_users[user] for user in test_users}
+control_group = {user: gmv for user, gmv in gmv_x_users.items() if user not in test_users}
+
+# ARPU
+arpu_test = sum(test_group.values()) / len(test_group) if test_group else 0
+arpu_control = sum(control_group.values()) / len(control_group) if test_group else 0
+
+print(f"ARPU по тестовой группе: {arpu_test}")
+print(f"ARPU по контрольной группе: {arpu_control}")
+
+
+------------SQL
+Задача на чек компании Well
+Дана следующая схема таблиц sps:
+Sps.Order – таблица с заказами клиентов
+id     |  number    |  clientid   |  date
+
+int    |  varchar   |  int        |  date
+
+Sps.Order.id = Sps.order_details.orderid
+
+Sps.order_details – таблица с детализацией заказа
+orderid    |  itemid    |  price    | quantity
+int        |  int       |  float    | int
+
+Sps.order_details.itemid = Sps.item_info.id
+
+Sps.item_info – таблица с информацией о товарах 
+id   | name    |  companyid
+int  | varchar |  int
+
+Sps.item_info.companyid = Sps.company_info.id
+
+Sps.company_info
+id    | name
+int   | varchar
+
+Задание: получить таблицу, которая будет содержать информацию о количестве уникальных клиентов, выручке и среднему чеку по компании Well
+
+-- output: cnt_uniq_clients, revenue, c.name
+
+select 
+    c.name as company_name,
+    count(distinct clientid) as cnt_unique_clients,
+    sum(od.price * od.quantity) as revenue,
+    sum(od.price * od.quantity) / count(distinct orderid) as avg_check
+from order o
+JOIN sps.order_details od 
+    ON o.id = od.orderid
+JOIN sps.item_info ii 
+    ON od.itemid = ii.id
+JOIN sps.company_info c 
+    ON ii.companyid = c.id
+where c.name = 'Well'
+group by c.name
+
+
+Задача на валюту
+Есть таблица транзакций в  валюте:
++-------------+--------------+
+| Column Name | Type         |
++-------------+--------------+
+| id          | int          |
+| date        | date         |
+| currency    | varchar(8)   |
+| amount      | float        |
++-------------+--------------+
+id – primary key таблицы
+И вторая таблица с курсами валюте на конкртеный день:
++-------------+--------------+
+| Column Name | Type         |
++-------------+--------------+
+| id          | int          |
+| date        | date         |
+| currency    | varchar(8)   |
+| exc_cource  | float        |
++-------------+--------------+
+id – primary key таблицы
+Задание
+Добавить в таблицу 1 поле rub_amount, равное величине транзакций, переведенной в рубли.
+Примечание: таблица с курсами пишется только по будним дням, а транзакции так же могут происходить и в выходные, и в праздники. 
+Для этого берите последний будний день до выходных
+
+
+WITH latest_exchange_rate AS 
+(
+    SELECT 
+        r.currency,
+        r.date AS rate_date,
+        r.exc_cource,
+        ROW_NUMBER() OVER (PARTITION BY r.currency, t.date ORDER BY r.date DESC) AS rnk
+    FROM exchange_rates r
+    JOIN transactions t
+        ON r.currency = t.currency
+        AND r.date <= t.date
+)
+SELECT 
+    t.id,
+    t.date,
+    t.currency,
+    t.amount,
+    t.amount * ler.exc_cource AS rub_amount
+FROM transactions t
+JOIN latest_exchange_rate ler
+    ON t.currency = ler.currency
+WHERE ler.rnk = 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

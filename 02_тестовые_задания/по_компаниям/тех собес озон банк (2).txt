@@ -1,0 +1,172 @@
+Вопрос про парадокс Симпсона
+Какие распределения знаешь
+Вопросы про джоины (сколько строк получится при INNER JOIN, LEFT JOIN, таблицы 2 строки и 3 строки)
+
+
+1 SQL
+
+Примечание видам действий:
+•	Page_view – просмотр страницы
+•	View – просмотр пользователем с элемента(баннер, кнопка, любая часть сайта) страницы. Отправляется только тогда, когда элемент попадает в разрешение экрана пользователя
+•	Click – клик по элементу(баннер, кнопка, любая часть сайта) страницы. Отправляется только тогда, когда элемент попадает в разрешение экрана пользователя. До тех пор, пока клиент не доскролил до элемента страницы и не нажал на него, событие не будет отправлено.
+
+Поле            Значение                Формат              Особенности заполнения
+
+user_client_id  уникальный ключ клиента  int
+
+date            дата события по клиенту  date
+
+timestamp       время события по клиенту timestamp
+
+attributes  платформа, с которой заходил пользователь   varchar ios, android
+
+page_current_url    страница, на которой пользователь  varchar /home, /catalog, /checkout
+                    находится в текущий момент
+
+action_type     вид действия пользователя на странице.  varchar page_view, view, click
+
+widget_id       уникальный ключ элемента страницы.      int
+
+
+Кейс
+Для задачи рассмотрим страницу каталог (/catalog). На странице находятся два виджета (widget_id 522955,522957). Первый - в верху страницы, второй – в конце страницы, виден только после проскролла страницы.
+Задания.
+1.	Построить скрипт, считающий конверсию из просмотра виджета 522955 в клик по нему по дням.
+
+
+-- отфильтруем исходную таблицу Events по заданному условию (ускоряет работу с большими данными)
+WITH filtered_events AS (
+     SELECT user_client_id
+            , date
+            , action_type
+       FROM Events
+      WHERE page_current_url = '/catalog' AND widget_id = 522955
+),
+
+-- группируем по пользователю и дате кол-во тех, кто увидел виджет
+views_by_user_date AS (
+     SELECT user_client_id
+            , date
+            , COUNT(*) AS cnt_view
+       FROM filtered_events
+      WHERE action_type = 'view'
+      GROUP BY user_client_id, date
+),
+
+-- группируем по пользователю и дате кол-во тех, кто увидел виджет И КЛИКНУЛ ПО НЕМУ
+clicks_by_user_date AS (
+     SELECT user_client_id
+            , date
+            , COUNT(*) AS cnt_click
+       FROM filtered_events
+      WHERE action_type = 'click'
+      GROUP BY user_client_id, date
+)
+
+SELECT v.day
+       , COUNT(DISTINCT v.user_client_id) AS unique_viewers -- внутри каждой группировки считается количество уникальных пользователей из таблицы views_by_user_date (т.е. кол-во уникальных пользователей, которые увидели виджет)
+       , COUNT(DISTINCT c.user_client_id) AS unique_clickers -- внутри каждой группировки считается количество уникальных пользователей из таблицы clicks_by_user_date (т.е. кол-во уникальных пользователей, которые кликнули по виджету)
+       , CASE
+             WHEN COUNT(DISTINCT v.user_client_id) = 0 THEN 0 -- если ни один пользователь не увидел виджет, то конверсия = 0
+             ELSE ROUND(COUNT(DISTINCT c.user_client_id) / COUNT(DISTINCT v.user_client_id) * 100.0, 2) -- в остальных случаях работает вот такая формула с округлением
+         END AS conversion_rate_percent
+  FROM views_by_user_date AS v
+  LEFT JOIN clicks_by_user_date AS c ON v.user_client_id = c.user_client_id AND v.date = c.date
+ GROUP BY v.date
+ ORDER BY v.date
+
+
+2*.	Построить скрипт, считающий процент проскрола до виджета 522957 из всех, кто перешел на каталог, по дням.
+
+
+-- отфильтруем исходную таблицу Events по заданному условию (ускоряет работу с большими данными)
+WITH filtered_events AS (
+     SELECT user_client_id
+            , date
+            , action_type
+       FROM Events
+      WHERE page_current_url = '/catalog' AND widget_id = 522957
+),
+
+-- группируем по пользователю и дате кол-во тех, кто перешёл в каталог
+page_viewers AS (
+     SELECT user_client_id
+            , date
+            , COUNT(*) AS cnt_page_view
+       FROM filtered_events
+      WHERE action_type = 'page_view'
+      GROUP BY user_client_id, date
+),
+
+-- группируем по пользователю и дате кол-во тех, кто увидел виджет (=проскроллил страницу до конца)
+widget_viewers AS (
+     SELECT user_client_id
+            , date
+            , COUNT(*) AS cnt_widget_view
+       FROM filtered_events
+      WHERE action_type = 'view'
+      GROUP BY user_client_id, date
+),
+
+SELECT p.day
+       , COUNT(DISTINCT p.user_client_id) AS unique_visitors
+       , COUNT(DISTINCT w.user_client_id) AS unique_proscrollers
+       , CASE
+             WHEN COUNT(DISTINCT p.user_client_id) = 0 THEN 0 -- если ни один пользователь не зашёл в каталог, то конверсия = 0
+             ELSE ROUND(COUNT(DISTINCT w.user_client_id) / COUNT(DISTINCT p.user_client_id) * 100.0, 2) -- в остальных случаях работает вот такая формула с округлением
+         END AS proscroll_rate_percent
+  FROM page_viewers AS p
+  LEFT JOIN widget_viewers AS w ON p.date = w.date AND p.user_client_id = w.user_client_id
+ GROUP BY p.date
+ ORDER BY p.date
+
+
+
+2 SQL
+
+Дана таблица user_orders:
+
+| ts | user_id | order_value |
+
+Задача: для каждого пользователя вернуть сумму первой покупки.
+
+
+WITH cte AS (
+    SELECT user_id,
+           order_value,
+           ROW_NUMBER OVER (PARTITION BY user_id ORDER BY ts) AS rn
+      FROM user_orders
+)
+
+SELECT user_id,
+       order_value
+  FROM cte
+ WHERE rn = 1
+
+
+
+
+3 Python
+
+Назовем натуральное число честно четным, если все цифры в его десятичной записи четные. Например, числа 4826 и 8802 - честно четные, а 79, 301 и 1478 - нет.
+Вам необходимо найти количество честно четных чисел от 1 до п.
+Примеры:
+n = 1, output = 0
+n = 2, output = 1
+n = 10, output = 4 (2, 4, 6, 8)
+
+n = 22
+counter = 0
+
+for i in range(1, n + 1):
+    flag = True
+    while i > 0:
+        last_digit = i % 10
+        if last_digit % 2 != 0:
+            flag = False
+            break
+        i = i // 10
+    if flag:
+        counter += 1
+
+print(counter)

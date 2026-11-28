@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Охота за работой — трекер</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0d0d0f;
+      color: #d4d4dc;
+      min-height: 100vh;
+      padding: 24px;
+      line-height: 1.6;
+    }
+
+    .app {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #17171b;
+      border-radius: 8px;
+      padding: 22px 26px;
+      margin-bottom: 18px;
+      border: 1px solid #2a2a30;
+    }
+
+    .card:hover {
+      border-color: #3a3a44;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .header h1 {
+      font-size: 26px;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+      color: #e8e8f0;
+    }
+
+    .level-badge {
+      background: #22222a;
+      color: #b8b8cc;
+      font-weight: 400;
+      font-size: 15px;
+      padding: 6px 18px;
+      border-radius: 30px;
+      border: 1px solid #33333d;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .level-badge strong {
+      color: #e0e0ec;
+      font-weight: 600;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .stat-item {
+      background: #121216;
+      border-radius: 6px;
+      padding: 14px 12px;
+      text-align: center;
+      border: 1px solid #26262e;
+    }
+
+    .stat-item .num {
+      font-size: 24px;
+      font-weight: 600;
+      color: #ececf4;
+    }
+
+    .stat-item .label {
+      font-size: 12px;
+      color: #7a7a8a;
+      margin-top: 2px;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+    }
+
+    .stat-item.accent .num {
+      color: #8a9aff;
+    }
+
+    .task-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .task {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      background: #121216;
+      border-radius: 6px;
+      border: 1px solid #26262e;
+      transition: 0.2s;
+    }
+
+    .task:hover {
+      border-color: #3a3a48;
+    }
+
+    .task.done {
+      background: #14141e;
+      border-color: #2a2a5a;
+      opacity: 0.7;
+    }
+
+    .task .info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .task .info .name {
+      font-weight: 400;
+      font-size: 15px;
+      color: #e0e0ec;
+    }
+
+    .task .info .desc {
+      font-size: 13px;
+      color: #7a7a8a;
+      font-weight: 300;
+    }
+
+    .task .info .desc strong {
+      color: #8a9aff;
+      font-weight: 400;
+    }
+
+    .task .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .task .controls button {
+      background: #1a1a2a;
+      color: #b8b8cc;
+      border: 1px solid #2a2a4a;
+      width: 32px;
+      height: 32px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 300;
+      transition: 0.15s;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .task .controls button:hover {
+      background: #2a2a4a;
+      border-color: #4a4a7a;
+      color: #e8e8f4;
+    }
+
+    .task .controls button:active {
+      transform: scale(0.95);
+    }
+
+    .task .controls .count {
+      min-width: 28px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 400;
+      color: #d4d4dc;
+    }
+
+    .task .controls .btn-done {
+      background: #1a1a2e;
+      border-color: #2a2a5a;
+      color: #8a9aff;
+      width: auto;
+      padding: 0 16px;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+    }
+
+    .task .controls .btn-done:hover {
+      background: #2a2a5a;
+      border-color: #4a4a8a;
+      color: #b8c8ff;
+    }
+
+    .task .controls .btn-done:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .task .controls .btn-done.active {
+      background: #2a3a6a;
+      border-color: #5a6aaa;
+      color: #d4d4ec;
+    }
+
+    .task .points {
+      font-weight: 300;
+      color: #8a9aff;
+      background: #1a1a2a;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      border: 1px solid #2a2a4a;
+      flex-shrink: 0;
+    }
+
+    .bonus-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 28px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid #22222a;
+      font-size: 14px;
+      font-weight: 300;
+      color: #8a8a9a;
+    }
+
+    .bonus-row .bonus {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .bonus-row .bonus .badge {
+      background: #1a1a2a;
+      color: #8a9aff;
+      padding: 2px 14px;
+      border-radius: 30px;
+      font-weight: 400;
+      font-size: 13px;
+      border: 1px solid #2a2a4a;
+    }
+
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .shop-item {
+      background: #121216;
+      border: 1px solid #26262e;
+      border-radius: 6px;
+      padding: 16px 10px;
+      text-align: center;
+      transition: 0.2s;
+    }
+
+    .shop-item:hover {
+      border-color: #3a3a48;
+    }
+
+    .shop-item .emoji {
+      font-size: 26px;
+    }
+
+    .shop-item .name {
+      font-weight: 400;
+      font-size: 14px;
+      margin: 6px 0 2px;
+      color: #d4d4dc;
+    }
+
+    .shop-item .cost {
+      font-size: 13px;
+      color: #7a7a8a;
+      font-weight: 300;
+    }
+
+    .shop-item .cost strong {
+      color: #8a9aff;
+      font-weight: 400;
+    }
+
+    .shop-item .buy-btn {
+      margin-top: 10px;
+      background: #1a1a2e;
+      color: #b8b8cc;
+      border: 1px solid #2a2a4a;
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-weight: 400;
+      font-size: 13px;
+      cursor: pointer;
+      transition: 0.15s;
+      width: 100%;
+      font-family: inherit;
+    }
+
+    .shop-item .buy-btn:hover {
+      background: #2a2a4a;
+      border-color: #4a4a7a;
+      color: #e8e8f4;
+    }
+
+    .shop-item .buy-btn:disabled {
+      background: #14141a;
+      border-color: #22222a;
+      color: #4a4a5a;
+      cursor: not-allowed;
+    }
+
+    .reset-area {
+      text-align: right;
+    }
+
+    .reset-btn {
+      background: none;
+      border: none;
+      color: #4a4a5a;
+      font-size: 12px;
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 30px;
+      transition: 0.15s;
+      font-family: inherit;
+    }
+
+    .reset-btn:hover {
+      color: #8a6a7a;
+      background: #1a1418;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1a1a22;
+      color: #d4d4dc;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-weight: 300;
+      border: 1px solid #2a2a3a;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+      opacity: 0;
+      transition: 0.3s;
+      pointer-events: none;
+      z-index: 999;
+      font-size: 14px;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(-8px);
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+      color: #b8b8cc;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #6a6a7a;
+      font-weight: 300;
+    }
+
+    @media (max-width: 500px) {
+      body { padding: 14px; }
+      .card { padding: 16px 14px; }
+      .header h1 { font-size: 20px; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .shop-grid { grid-template-columns: 1fr 1fr; }
+      .task { padding: 10px 12px; flex-wrap: wrap; }
+      .task .controls { margin-left: auto; }
+      .task .points { display: none; }
+      .task .controls .btn-done { padding: 0 12px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="card">
+      <div class="header">
+        <h1>🎯 Охота за работой</h1>
+        <div class="level-badge">
+          🏅 Уровень <strong id="levelDisplay">1</strong>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item accent">
+          <div class="num" id="totalPoints">0</div>
+          <div class="label">⭐ Баллов</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" id="tasksDoneToday">0</div>
+          <div class="label">✅ Задач сегодня</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" id="streakDays">0</div>
+          <div class="label">🔥 Дней подряд</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" id="totalResumes">0</div>
+          <div class="label">📤 Всего откликов</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
+        <span class="section-title">📋 Задачи на сегодня</span>
+        <span class="subtitle" id="dateLabel"></span>
+      </div>
+      <div class="task-list" id="taskList"></div>
+
+      <div class="bonus-row">
+        <div class="bonus">🔥 Стрелка (все задачи) <span class="badge" id="streakBonusDisplay">+0</span></div>
+        <div class="bonus">📅 Бонус за серию <span class="badge" id="dailyBonusDisplay">+0</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
+        <span class="section-title">🏪 Магазин наград</span>
+        <span class="subtitle">трать баллы на отдых</span>
+      </div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </div>
+
+    <div class="card" style="background:transparent; border:none; padding:0;">
+      <div class="reset-area">
+        <button class="reset-btn" id="resetBtn">⟳ Сбросить прогресс</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ============================================================
+    //  ГЕЙМИФИЦИРОВАННЫЙ ТРЕКЕР ПОИСКА РАБОТЫ
+    // ============================================================
+
+    const TASKS = [
+      { id: 'hh', label: '📧 HH.ru', desc: 'Отправить резюме', points: 10, target: 5 },
+      { id: 'superjob', label: '📧 SuperJob', desc: 'Отправить резюме', points: 10, target: 5 },
+      { id: 'tg', label: '💬 Telegram', desc: 'Откликнуться на вакансии', points: 15, target: 5 },
+      { id: 'interview', label: '🎯 Вопросы для собеседования', desc: 'Ответить на вопросы', points: 5, target: 3 },
+    ];
+
+    const SHOP = [
+      { id: 'series', label: '📺 Сериал без вины', cost: 30, emoji: '📺' },
+      { id: 'games', label: '🕹️ Игровой вечер', cost: 50, emoji: '🕹️' },
+      { id: 'pizza', label: '🍕 Заказать пиццу', cost: 40, emoji: '🍕' },
+      { id: 'sleep', label: '🛌 Сон на час дольше', cost: 20, emoji: '🛌' },
+    ];
+
+    const LEVELS = [
+      { minPoints: 0, title: 'Новичок' },
+      { minPoints: 50, title: 'Искатель' },
+      { minPoints: 120, title: 'Охотник' },
+      { minPoints: 220, title: 'Профи' },
+      { minPoints: 350, title: 'Мастер' },
+      { minPoints: 500, title: 'Легенда' },
+    ];
+
+    let state = {
+      tasks: {},
+      points: 0,
+      streak: 0,
+      totalResumes: 0,
+      lastDate: null,
+      purchases: [],
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem('jobHuntTrackerRus');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = parsed;
+          const today = getToday();
+          if (state.lastDate !== today) {
+            for (const t of TASKS) {
+              if (state.tasks[t.id]) state.tasks[t.id].done = false;
+            }
+            state.lastDate = today;
+            saveState();
+          }
+        } else {
+          initState();
+        }
+      } catch {
+        initState();
+      }
+      recalcStreak();
+      saveState();
+    }
+
+    function initState() {
+      state.tasks = {};
+      for (const t of TASKS) {
+        state.tasks[t.id] = { done: false, count: 0 };
+      }
+      state.points = 0;
+      state.streak = 0;
+      state.totalResumes = 0;
+      state.lastDate = getToday();
+      state.purchases = [];
+      saveState();
+    }
+
+    function saveState() {
+      localStorage.setItem('jobHuntTrackerRus', JSON.stringify(state));
+    }
+
+    function getToday() {
+      return new Date().toISOString().slice(0, 10);
+    }
+
+    function recalcStreak() {
+      const today = getToday();
+      const yesterday = new Date();
+      yesterday.setDate(yesterday.getDate() - 1);
+      const yStr = yesterday.toISOString().slice(0, 10);
+      if (state.lastDate !== today && state.lastDate !== yStr) {
+        state.streak = 0;
+      }
+      saveState();
+    }
+
+    function render() {
+      renderTasks();
+      renderStats();
+      renderShop();
+      renderLevel();
+      renderBonuses();
+      document.getElementById('dateLabel').textContent = getToday().replace(/-/g, '.');
+    }
+
+    function renderTasks() {
+      const container = document.getElementById('taskList');
+      let html = '';
+      let allDone = true;
+      for (const t of TASKS) {
+        const task = state.tasks[t.id] || { done: false, count: 0 };
+        const done = task.done || false;
+        if (!done) allDone = false;
+        const count = task.count || 0;
+        const progress = Math.min(count, t.target);
+        const cls = done ? 'task done' : 'task';
+        const canComplete = count >= t.target && !done;
+        const isComplete = done;
+
+        html += `
+          <div class="${cls}" data-id="${t.id}">
+            <div class="info">
+              <div class="name">${t.label}</div>
+              <div class="desc">${t.desc} <strong>${progress}/${t.target}</strong></div>
+            </div>
+            <div class="controls">
+              <button class="btn-minus" data-id="${t.id}" ${count <= 0 ? 'disabled' : ''}>−</button>
+              <span class="count">${count}</span>
+              <button class="btn-plus" data-id="${t.id}">+</button>
+              <button class="btn-done ${isComplete ? 'active' : ''}" data-id="${t.id}" ${!canComplete && !isComplete ? 'disabled' : ''}>
+                ${isComplete ? '✅' : '✅'}
+              </button>
+            </div>
+            <div class="points">+${t.points}</div>
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+
+      container.querySelectorAll('.btn-plus').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          const task = state.tasks[id];
+          if (!task || task.done) return;
+          if (task.count < TASKS.find(t => t.id === id).target) {
+            task.count = (task.count || 0) + 1;
+            saveState();
+            render();
+            showToast(`+1 · ${task.count}/${TASKS.find(t=>t.id===id).target}`);
+          }
+        });
+      });
+
+      container.querySelectorAll('.btn-minus').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          const task = state.tasks[id];
+          if (!task || task.done) return;
+          if (task.count > 0) {
+            task.count -= 1;
+            saveState();
+            render();
+            showToast(`−1 · ${task.count}/${TASKS.find(t=>t.id===id).target}`);
+          }
+        });
+      });
+
+      container.querySelectorAll('.btn-done').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          toggleTask(id);
+        });
+      });
+    }
+
+    function toggleTask(id) {
+      const task = state.tasks[id];
+      const tDef = TASKS.find(t => t.id === id);
+      if (!task || !tDef) return;
+
+      if (task.done) {
+        task.done = false;
+        state.points = Math.max(0, state.points - tDef.points);
+        if (id === 'hh' || id === 'superjob' || id === 'tg') {
+          state.totalResumes = Math.max(0, state.totalResumes - tDef.target);
+        }
+        saveState();
+        render();
+        showToast(`❌ Задача отменена`);
+        return;
+      }
+
+      if (task.count < tDef.target) {
+        showToast(`⚠️ Нужно ещё ${tDef.target - task.count}`);
+        return;
+      }
+
+      task.done = true;
+      state.points += tDef.points;
+      if (id === 'hh' || id === 'superjob' || id === 'tg') {
+        state.totalResumes += tDef.target;
+      }
+
+      const allDone = TASKS.every(t => state.tasks[t.id]?.done === true);
+      if (allDone) {
+        state.points += 20;
+        state.streak += 1;
+        state.points += state.streak * 5;
+        showToast(`🔥 СТРЕЛКА! +20 баллов! Серия: ${state.streak} дней! +${state.streak * 5} бонусных баллов!`);
+      } else {
+        showToast(`✅ +${tDef.points} баллов! Осталось ${TASKS.filter(t => !state.tasks[t.id]?.done).length} задач`);
+      }
+
+      state.lastDate = getToday();
+      saveState();
+      render();
+    }
+
+    function renderStats() {
+      document.getElementById('totalPoints').textContent = state.points;
+      const doneToday = TASKS.filter(t => state.tasks[t.id]?.done === true).length;
+      document.getElementById('tasksDoneToday').textContent = doneToday;
+      document.getElementById('streakDays').textContent = state.streak;
+      document.getElementById('totalResumes').textContent = state.totalResumes;
+    }
+
+    function renderShop() {
+      const container = document.getElementById('shopGrid');
+      let html = '';
+      for (const item of SHOP) {
+        const canBuy = state.points >= item.cost;
+        const bought = state.purchases.includes(item.id);
+        html += `
+          <div class="shop-item">
+            <div class="emoji">${item.emoji}</div>
+            <div class="name">${item.label}</div>
+            <div class="cost">💰 <strong>${item.cost}</strong> баллов</div>
+            <button class="buy-btn" data-id="${item.id}" ${!canBuy || bought ? 'disabled' : ''}>
+              ${bought ? '✅ Куплено' : 'Купить'}
+            </button>
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+
+      container.querySelectorAll('.buy-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          buyReward(btn.dataset.id);
+        });
+      });
+    }
+
+    function renderLevel() {
+      let level = 1;
+      for (let i = LEVELS.length - 1; i >= 0; i--) {
+        if (state.points >= LEVELS[i].minPoints) {
+          level = i + 1;
+          break;
+        }
+      }
+      document.getElementById('levelDisplay').textContent = level;
+    }
+
+    function renderBonuses() {
+      const allDone = TASKS.every(t => state.tasks[t.id]?.done === true);
+      const streakBonus = allDone ? 20 : 0;
+      const dailyBonus = state.streak > 0 ? state.streak * 5 : 0;
+      document.getElementById('streakBonusDisplay').textContent = allDone ? `+${streakBonus}` : '+0';
+      document.getElementById('dailyBonusDisplay').textContent = state.streak > 0 ? `+${dailyBonus}` : '+0';
+    }
+
+    function buyReward(id) {
+      const item = SHOP.find(i => i.id === id);
+      if (!item) return;
+      if (state.points < item.cost) {
+        showToast('❌ Недостаточно баллов!');
+        return;
+      }
+      if (state.purchases.includes(id)) {
+        showToast('✅ Уже куплено!');
+        return;
+      }
+      state.points -= item.cost;
+      state.purchases.push(id);
+      saveState();
+      render();
+      showToast(`🎉 Куплено: ${item.label}! Наслаждайся!`);
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      if (confirm('Сбросить весь прогресс?')) {
+        initState();
+        render();
+        showToast('🔄 Прогресс сброшен');
+      }
+    });
+
+    loadState();
+    render();
+    showToast('🎯 Добро пожаловать! Сегодняшние задачи ждут тебя.');
+  </script>
+</body>
+</html>

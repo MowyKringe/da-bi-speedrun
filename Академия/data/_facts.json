@@ -1,0 +1,34 @@
+{
+  "orders_rows": 44466,
+  "orders_unique": 44307,
+  "dup_rows": 159,
+  "test_orders": 462,
+  "bad_date_rows": 1779,
+  "gap_days": [
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-14",
+    "2026-03-15",
+    "2026-03-16"
+  ],
+  "bot_sessions": 1800,
+  "pay_dups": 216,
+  "neg_prices": 40,
+  "users": 25000,
+  "tables": [
+    "users",
+    "sellers",
+    "products",
+    "orders",
+    "order_items",
+    "payments",
+    "returns",
+    "sessions",
+    "events",
+    "marketing_costs",
+    "support_tickets",
+    "experiments"
+  ]
+}

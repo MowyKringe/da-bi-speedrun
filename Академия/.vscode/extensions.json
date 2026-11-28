@@ -1,0 +1,8 @@
+﻿{
+  "recommendations": [
+    "ms-ossdata.vscode-pgsql",
+    "ms-vscode.powershell",
+    "ms-python.python",
+    "yzhang.markdown-all-in-one"
+  ]
+}

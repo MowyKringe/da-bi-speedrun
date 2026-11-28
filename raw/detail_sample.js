@@ -1,0 +1,3 @@
+﻿const https=require('https'), fs=require('fs');
+const get=(u)=>new Promise((res,rej)=>{https.get(u,{headers:{'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36','Accept-Language':'ru-RU,ru;q=0.9'}},r=>{if(r.statusCode!==200){rej(new Error('status '+r.statusCode));return;}const ch=[];r.on('data',d=>ch.push(d));r.on('end',()=>res(Buffer.concat(ch).toString('utf8')));}).on('error',rej);});
+(async()=>{ const html=await get('https://career.habr.com/vacancies/1000169748'); fs.writeFileSync('raw/sample_detail.html',html,'utf8'); console.log('len',html.length); })();
