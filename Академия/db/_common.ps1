@@ -1,5 +1,8 @@
-﻿# Общие параметры и функции для скриптов учебной базы
-$PgBin  = 'C:\Program Files\PostgreSQL\18\bin'
+# Общие параметры и функции для скриптов учебной базы
+$PgCandidates = @('18', '17', '16', '15') |
+    ForEach-Object { Join-Path ${env:ProgramFiles} "PostgreSQL\$_\bin" } |
+    Where-Object { Test-Path (Join-Path $_ 'pg_ctl.exe') }
+$PgBin  = if ($PgCandidates) { @($PgCandidates)[0] } else { Join-Path ${env:ProgramFiles} 'PostgreSQL\18\bin' }
 $PgRoot = Join-Path $env:LOCALAPPDATA 'analytics-pg'
 $PgData = Join-Path $PgRoot 'data'
 $PgLog  = Join-Path $PgRoot 'server.log'

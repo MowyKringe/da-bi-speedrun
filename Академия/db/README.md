@@ -4,6 +4,19 @@
 powershell -ExecutionPolicy Bypass -File db\start.ps1
 ```
 
+## Linux
+
+Аналог всех скриптов — `linux.sh` (кластер живёт в `<корень репозитория>/.pgdata`):
+
+```bash
+./db/linux.sh init     # один раз: создать кластер, базу и залить CSV
+./db/linux.sh start
+./db/linux.sh status
+./db/linux.sh psql
+./db/linux.sh stop
+./db/linux.sh reload
+```
+
 Дальше можно работать:
 
 - **DBeaver**: New connection → PostgreSQL → host `127.0.0.1`, port `5433`, database `analytics`,

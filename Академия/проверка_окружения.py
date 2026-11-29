@@ -45,15 +45,23 @@ def exists(*paths):
     return None
 
 apps = {
-    "psql": [r"C:\Program Files\PostgreSQL\18\bin\psql.exe"],
+    "psql": [rf"C:\Program Files\PostgreSQL\{v}\bin\psql.exe" for v in (18, 17, 16, 15)],
     "DBeaver": [r"%LOCALAPPDATA%\DBeaver\dbeaver.exe", r"C:\Program Files\DBeaver\dbeaver.exe"],
     "VS Code": [r"%LOCALAPPDATA%\Programs\Microsoft VS Code\Code.exe"],
     "Power BI Desktop": [r"C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe"],
     "Git": [r"C:\Program Files\Git\cmd\git.exe"],
 }
-for name, paths in apps.items():
-    found = exists(*paths)
-    rows.append((OK if found else NO, name, found or "не найден"))
+if os.name == "nt":
+    for name, paths in apps.items():
+        found = exists(*paths)
+        rows.append((OK if found else NO, name, found or "не найден"))
+else:
+    import shutil
+    for name, binary in {"psql": "psql", "DBeaver": "dbeaver",
+                         "VS Code": "code", "Git": "git"}.items():
+        found = shutil.which(binary)
+        rows.append((OK if found else NO, name, found or "не найден"))
+    rows.append((NO, "Power BI Desktop", "нет версии для Linux"))
 
 # ---------------------------------------------------------------- база
 db_up = False
@@ -65,7 +73,8 @@ try:
 except Exception:
     db_up = False
 
-rows.append((OK if db_up else NO, f"PostgreSQL на порту {CONN['port']}", "работает" if db_up else "запусти db\\start.ps1"))
+_db_hint = "запусти db\\start.ps1" if os.name == "nt" else "запусти db/linux.sh start"
+rows.append((OK if db_up else NO, f"PostgreSQL на порту {CONN['port']}", "работает" if db_up else _db_hint))
 
 if db_up:
     try:
@@ -91,7 +100,8 @@ for st, name, note in rows:
 print("=" * 74)
 
 if not db_up:
-    print("  Следующий шаг: powershell -ExecutionPolicy Bypass -File db\\start.ps1")
+    hint = "powershell -ExecutionPolicy Bypass -File db\\start.ps1" if os.name == "nt" else "db/linux.sh start"
+    print(f"  Следующий шаг: {hint}")
 elif not os.path.exists(os.path.join(ROOT, "проверка", "эталоны.py")):
     print("  Нет папки проверки — проверь, что распакован весь архив Академии.")
 else:

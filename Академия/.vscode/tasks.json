@@ -1,10 +1,12 @@
-﻿{
+{
   "version": "2.0.0",
   "tasks": [
     {
       "label": "БД: запустить",
       "type": "shell",
       "command": "powershell -ExecutionPolicy Bypass -File db/start.ps1",
+      "linux": { "command": "./db/linux.sh start" },
+      "osx": { "command": "./db/linux.sh start" },
       "problemMatcher": [],
       "presentation": { "reveal": "always", "panel": "shared" }
     },
@@ -12,24 +14,32 @@
       "label": "БД: статус и таблицы",
       "type": "shell",
       "command": "powershell -ExecutionPolicy Bypass -File db/status.ps1",
+      "linux": { "command": "./db/linux.sh status" },
+      "osx": { "command": "./db/linux.sh status" },
       "problemMatcher": []
     },
     {
       "label": "БД: остановить",
       "type": "shell",
       "command": "powershell -ExecutionPolicy Bypass -File db/stop.ps1",
+      "linux": { "command": "./db/linux.sh stop" },
+      "osx": { "command": "./db/linux.sh stop" },
       "problemMatcher": []
     },
     {
       "label": "БД: перезалить данные из CSV",
       "type": "shell",
       "command": "powershell -ExecutionPolicy Bypass -File db/reload.ps1",
+      "linux": { "command": "./db/linux.sh reload" },
+      "osx": { "command": "./db/linux.sh reload" },
       "problemMatcher": []
     },
     {
       "label": "psql: консоль",
       "type": "shell",
       "command": "powershell -ExecutionPolicy Bypass -File db/psql.ps1",
+      "linux": { "command": "./db/linux.sh psql" },
+      "osx": { "command": "./db/linux.sh psql" },
       "problemMatcher": [],
       "presentation": { "reveal": "always", "panel": "dedicated", "focus": true }
     },
@@ -37,24 +47,32 @@
       "label": "Игра: статус",
       "type": "shell",
       "command": "python проверка/check.py",
+      "linux": { "command": "../.venv/bin/python проверка/check.py" },
+      "osx": { "command": "../.venv/bin/python проверка/check.py" },
       "problemMatcher": []
     },
     {
       "label": "Игра: карта квестов",
       "type": "shell",
       "command": "python проверка/check.py --map",
+      "linux": { "command": "../.venv/bin/python проверка/check.py --map" },
+      "osx": { "command": "../.venv/bin/python проверка/check.py --map" },
       "problemMatcher": []
     },
     {
       "label": "Проверить квест",
       "type": "shell",
       "command": "python проверка/check.py ${input:quest}",
+      "linux": { "command": "../.venv/bin/python проверка/check.py ${input:quest}" },
+      "osx": { "command": "../.venv/bin/python проверка/check.py ${input:quest}" },
       "problemMatcher": []
     },
     {
       "label": "Подсказка к квесту",
       "type": "shell",
       "command": "python проверка/check.py --hint ${input:quest}",
+      "linux": { "command": "../.venv/bin/python проверка/check.py --hint ${input:quest}" },
+      "osx": { "command": "../.venv/bin/python проверка/check.py --hint ${input:quest}" },
       "problemMatcher": []
     }
   ],
